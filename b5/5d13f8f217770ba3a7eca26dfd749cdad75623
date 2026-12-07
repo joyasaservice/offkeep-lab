@@ -1,0 +1,88 @@
+lab/vm/sync.sh
+  s_a1740bc5c9dfd5::t_dc977b3dec00fa 15,19
+pyproject.toml
+  s_a1740bc5c9dfd5::t_36c68cd5efe609 24-31
+lab/README.md
+  s_a1740bc5c9dfd5::t_f49b620bea259c 67
+experiments/updates/results/updates-20261207T165322Z/summary.json
+  s_a1740bc5c9dfd5::t_b0ea232a7cc952 1-246
+experiments/updates/update_fixture.py
+  s_a1740bc5c9dfd5::t_7186b6b4b3a544 1-23,25-63,69-125,127,129-143,145-150
+  s_a1740bc5c9dfd5::t_36c68cd5efe609 64-68
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 24,126,128,144
+experiments/updates/update_package.py
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 80,121,217,238,388
+  s_a1740bc5c9dfd5::t_7186b6b4b3a544 1-79,81-120,122-216,218-237,239-387,389-434
+experiments/updates/archives.toml
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 1-11
+experiments/updates/README.md
+  s_a1740bc5c9dfd5::t_745fc9ecf94899 3
+  s_a1740bc5c9dfd5::t_f49b620bea259c 31-32,35-50,54-81
+experiments/updates/update_groups.py
+  s_a1740bc5c9dfd5::t_7186b6b4b3a544 2-42,44-667
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 1,43
+experiments/updates/updater_core.py
+  s_a1740bc5c9dfd5::t_bc8f5859b79ec4 1
+  s_a1740bc5c9dfd5::t_7186b6b4b3a544 2-20,23,30-383
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 21-22,24-29
+experiments/updates/update_recovery_probe.py
+  s_a1740bc5c9dfd5::t_7186b6b4b3a544 1-30,32-128
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 31
+README.md
+  s_a1740bc5c9dfd5::t_745fc9ecf94899 11
+experiments/updates/results/updates-20261207T165322Z/inputs.sha256
+  s_a1740bc5c9dfd5::t_b0ea232a7cc952 1-8
+experiments/updates/measure.sh
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 2-4,6-8,10-11,16-20
+  s_a1740bc5c9dfd5::t_7186b6b4b3a544 1,5,9,12-15
+experiments/updates/updater_reader_check.py
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 59
+  s_a1740bc5c9dfd5::t_7186b6b4b3a544 1-58,60-570
+experiments/updates/update_measure.py
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 18,26-65,75,142
+  s_a1740bc5c9dfd5::t_7186b6b4b3a544 1-17,19-25,66-74,76-141,143-192
+experiments/updates/baseline.py
+  s_a1740bc5c9dfd5::t_31e87cec2a461e 1-191
+experiments/updates/run.py
+  s_a1740bc5c9dfd5::t_1e0f69f05e903e 1-98,102-103,115-128,130-134,141-154,163-196,207-237,240-298,301-302,304-356,363-364,366-369,373-428,436-450
+  s_a1740bc5c9dfd5::t_36c68cd5efe609 99-101,429-435
+  s_a1740bc5c9dfd5::t_bc8f5859b79ec4 104-114,135-140,155-162,197-206,357-362,365,370-372
+  s_a1740bc5c9dfd5::t_0399c87ef0612e 129,299-300,303
+  s_a1740bc5c9dfd5::t_3afd3e4b5550b9 238-239
+experiments/updates/zimlayout.py
+  s_a1740bc5c9dfd5::t_d719d1e2d69f47 1,3-4
+  s_a1740bc5c9dfd5::t_7186b6b4b3a544 2,5-321
+experiments/updates/results/updates-20261207T165322Z/manifest.json
+  s_a1740bc5c9dfd5::t_b0ea232a7cc952 1-138
+experiments/updates/results/updates-20261207T165322Z/report.md
+  s_a1740bc5c9dfd5::t_745fc9ecf94899 30-32,35-43
+  s_a1740bc5c9dfd5::t_b9494cccbf7827 44-52
+  s_a1740bc5c9dfd5::t_b0ea232a7cc952 1-29
+  s_a1740bc5c9dfd5::t_0ce5f6f5c304e1 33-34
+experiments/updates/results/updates-20261207T165322Z/checks.json
+  s_a1740bc5c9dfd5::t_b0ea232a7cc952 1-58
+experiments/updates/update_fixture.py.lock
+  s_a1740bc5c9dfd5::t_262fb15cb378df 1-35
+experiments/updates/update_measure.py.lock
+  s_a1740bc5c9dfd5::t_829325a2d51e7d 1-35
+experiments/updates/update_package.py.lock
+  s_a1740bc5c9dfd5::t_107c0b3eadaaa8 1-35
+experiments/updates/update_recovery_probe.py.lock
+  s_a1740bc5c9dfd5::t_2af716fc7701eb 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "b55d13f8f217770ba3a7eca26dfd749cdad75623",
+  "prompts": {},
+  "sessions": {
+    "s_a1740bc5c9dfd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d981d3d8-99a4-4de1-a42b-d491d2402444",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "solsarratea <ssarratea@mailbox.org>"
+    }
+  }
+}
