@@ -1,0 +1,126 @@
+experiments/analytics/traffic.py
+  s_a1740bc5c9dfd5::t_7f42bfc19850fd 5-6,8
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 9,15,18-19,43-44
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 1-4,7,10-14,16-17,20-42,45-314
+tests/test_detect_inputs.py
+  s_a1740bc5c9dfd5::t_8009b124fd0f4d 17-19
+experiments/analytics/results/analytics-20261207T162154Z/summary.json
+  s_a1740bc5c9dfd5::t_5e99b9c762d5da 1-364
+lab/README.md
+  s_a1740bc5c9dfd5::t_b83b3676ad9ab9 8,31,67-76
+README.md
+  s_a1740bc5c9dfd5::t_66ab7e9b92c2ac 10
+lab/apps/matomo/php-fpm.conf
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 1-2
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 3-6
+experiments/analytics/README.md
+  s_a1740bc5c9dfd5::t_66ab7e9b92c2ac 3
+  s_a1740bc5c9dfd5::t_b83b3676ad9ab9 34,40-54,58-84,100
+lab/apps/offspot/prepare.sh
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 10-11,19-20
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 2
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 1,3-9,12-18,21-29
+lab/apps/accounts.env
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 2-4
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 1
+fixtures/zim-corpus/README.md
+  s_a1740bc5c9dfd5::t_b83b3676ad9ab9 1-46
+lab/apps/matomo/compose.yaml
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 2-3,5-10,12-14,16,18-28,31-45,47-74,76-89
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 4,11,15,17,29-30,46
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 1,75
+lab/apps/matomo/Dockerfile
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 1,3-18
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 2
+tests/test_resources.py
+  s_a1740bc5c9dfd5::t_f236eacd144fec 1-60
+lab/network/labserver.slice
+  s_a1740bc5c9dfd5::t_2775bf2f393520 5
+  s_a1740bc5c9dfd5::t_f236eacd144fec 1-3
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 4,6-12
+lab/apps/offspot/compose.yaml
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 2-3,5-8,10-30
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 4,9
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 1
+fixtures/zim-corpus/build_corpus.py
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 31-32,266
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 1-4,6,8-9,12-30,33-55,57-61,63-67,69-265,267-299,301-315,317-339,348-363
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 5,7,10-11,56,62,68,300,316,340-347
+lab/apps/kiwix/compose.yaml
+  s_a1740bc5c9dfd5::t_f236eacd144fec 2,8-9
+lab/apps/offspot/packages.yaml
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 1-13
+src/offkeep_lab/resources.py
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-27,29-136,138-197,199-246
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 198
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 137
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 28
+lab/network/hosts
+  s_a1740bc5c9dfd5::t_f236eacd144fec 1-3
+lab/apps/caddy/prepare.sh
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 9-10,18
+  s_a1740bc5c9dfd5::t_cb16dc8a16eab7 19-20
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 1,3-8,11-17,21-29
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 2
+pyproject.toml
+  s_a1740bc5c9dfd5::t_f236eacd144fec 24-25
+tests/test_analytics_expected.py
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 2-9,13-14,16-63
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 1,10-12,15
+lab/apps/matomo/php.ini
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 1-4
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 5
+lab/apps/matomo/prepare.sh
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 12,17-18,23,81,84,97,109,113
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 2,6,14,57,88-89,104
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 1,3-5,7-11,13,15-16,19-22,24-56,58-80,82-83,85-87,90-96,98-103,105-108,110-112,114-125
+experiments/analytics/results/analytics-20261207T162154Z/accuracy.json
+  s_a1740bc5c9dfd5::t_5e99b9c762d5da 1-746
+experiments/analytics/results/analytics-20261207T162154Z/manifest.json
+  s_a1740bc5c9dfd5::t_5e99b9c762d5da 1-116
+lab/vm/guest-prepare.sh
+  s_a1740bc5c9dfd5::t_f236eacd144fec 2,11-19
+  s_a1740bc5c9dfd5::t_62bb74253afac2 20
+lab/apps/caddy/compose.yaml
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 1
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 6,11
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 2-5,7-10,12-25
+experiments/analytics/expected.py
+  s_a1740bc5c9dfd5::t_7f42bfc19850fd 1
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 2-148
+experiments/analytics/results/analytics-20261207T162154Z/report.md
+  s_a1740bc5c9dfd5::t_66ab7e9b92c2ac 45-64
+  s_a1740bc5c9dfd5::t_5e99b9c762d5da 1-44
+lab/apps/caddy/Caddyfile
+  s_a1740bc5c9dfd5::t_4b7e1dce765ad3 19
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 1-18,20-37
+experiments/analytics/run.py
+  s_a1740bc5c9dfd5::t_a2db3d34d0383f 3,6,8,10,13,16,24-42,46-47,51-54,56-67,69,71-76,78,80,82-83,85-86,88,90-95,104-140,145-195,197-217,219-338,340-342,344-349,351-383,385-386,388-613,672-673,750-751,754,757-758,772,774,777-783,785-790,792-800,802-810,812-817,819-826,850-851,853-854,859-862
+  s_a1740bc5c9dfd5::t_e42c1ae0453ef8 834
+  s_a1740bc5c9dfd5::t_6f2f627aabefb1 1-2,4-5,7,9,11-12,14-15,17-23,45,48,68,70,77,79,81,84,87,89,96-103,141-144,614-671,674-749,752-753,755,759-771,773,775-776,784,791,801,811,818,827-833,835-849,852,855-858
+  s_a1740bc5c9dfd5::t_efc1d10e240a4a 43-44,49-50,55,196,218,339,343,350,384,387,756
+experiments/analytics/results/analytics-20261207T162154Z/ground-truth.json
+  s_a1740bc5c9dfd5::t_3e1b4c97acba63 1-23283
+experiments/analytics/results/analytics-20261207T162154Z/matomo-import-B.txt
+  s_a1740bc5c9dfd5::t_deb9aef1d83cd6 1-40
+experiments/analytics/results/analytics-20261207T162154Z/matomo-import-C.txt
+  s_a1740bc5c9dfd5::t_2a03423b095ca5 1-40
+experiments/analytics/results/analytics-20261207T162154Z/matomo-import-D.txt
+  s_a1740bc5c9dfd5::t_306a198e3b2794 1-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "7cfb81e32fbfde3ad89063451374e559684018c6",
+  "prompts": {},
+  "sessions": {
+    "s_a1740bc5c9dfd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d981d3d8-99a4-4de1-a42b-d491d2402444",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "solsarratea <ssarratea@mailbox.org>"
+    }
+  }
+}
