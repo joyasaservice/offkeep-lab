@@ -1,0 +1,152 @@
+[
+  {
+    "opens": false,
+    "page": "case-external-citation",
+    "reason": "no response in 5 s",
+    "target": "//external.example/cited-page.html"
+  },
+  {
+    "opens": false,
+    "page": "case-external-link-no-scheme",
+    "reason": "no response in 5 s",
+    "target": "//external.example/paper-no-scheme.pdf"
+  },
+  {
+    "opens": false,
+    "page": "case-external-pdf",
+    "reason": "no response in 5 s",
+    "target": "//external.example/paper.pdf"
+  },
+  {
+    "opens": false,
+    "page": "case-external-script-link",
+    "reason": "no response in 5 s",
+    "target": "//external.example/paper-from-script.pdf"
+  },
+  {
+    "opens": true,
+    "page": "case-internal-link",
+    "reason": "http 200",
+    "target": "target-page"
+  },
+  {
+    "opens": true,
+    "page": "case-internal-pdf",
+    "reason": "http 200",
+    "target": "docs/included.pdf"
+  },
+  {
+    "opens": true,
+    "page": "case-internal-redirect",
+    "reason": "http 302",
+    "target": "old-name"
+  },
+  {
+    "opens": false,
+    "page": "case-missing-page",
+    "reason": "http 404",
+    "target": "not-in-archive"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-citation"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-css-image"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-iframe"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-image"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-link-no-scheme"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-media"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-pdf"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-script"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-script-link"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-external-stylesheet"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-internal-image"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-internal-link"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-internal-pdf"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-internal-redirect"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-internal-stylesheet"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-missing-image"
+  },
+  {
+    "opens": true,
+    "page": "index",
+    "reason": "http 200",
+    "target": "case-missing-page"
+  }
+]

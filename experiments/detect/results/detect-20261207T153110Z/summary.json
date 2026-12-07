@@ -1,0 +1,185 @@
+{
+  "archives": {
+    "cyborg": {
+      "click_reasons": {
+        "Page.goto: Timeout 15000ms exceeded.": 1271,
+        "http 200": 757,
+        "http 302": 16,
+        "http 307": 4,
+        "net::ERR_NAME_NOT_RESOLVED": 19,
+        "no response in 5 s": 2373
+      },
+      "clicks_with_no_result": 1271,
+      "html_pages": 1466,
+      "links_clicked": 4440,
+      "load_reasons": {
+        "link: external address": 3868
+      },
+      "methods": {
+        "click-test": {
+          "answer": "finds-some",
+          "false_alarm_examples": [],
+          "false_alarms": 0,
+          "found": 2527,
+          "missed": 1136,
+          "seconds": 2280.1
+        },
+        "link-scan": {
+          "answer": "finds-some",
+          "false_alarm_examples": [
+            [
+              "1_Acknowledgements",
+              "//cyborganthropology.com/index.php/1_Acknowledgements"
+            ],
+            [
+              "1_Book_Description",
+              "//cyborganthropology.com/index.php/1_Book_Description"
+            ],
+            [
+              "1_Foreword",
+              "//cyborganthropology.com/index.php/1_Foreword"
+            ],
+            [
+              "1_Introduction",
+              "//cyborganthropology.com/index.php/1_Introduction"
+            ],
+            [
+              "2001:_A_Space_Odyssey",
+              "//cyborganthropology.com/index.php/2001%3A_A_Space_Odyssey"
+            ],
+            [
+              "4th_Person_Shooters",
+              "//cyborganthropology.com/index.php/4th_Person_Shooters"
+            ],
+            [
+              "4th_Wave_Cybernetics",
+              "//cyborganthropology.com/index.php/4th_Wave_Cybernetics"
+            ],
+            [
+              "50_Posts_About_Cyborgs",
+              "//cyborganthropology.com/index.php/50_Posts_About_Cyborgs"
+            ],
+            [
+              "5_Simple_Machines",
+              "//cyborganthropology.com/index.php/5_Simple_Machines"
+            ],
+            [
+              "A.I",
+              "//cyborganthropology.com/index.php/A.I"
+            ]
+          ],
+          "false_alarms": 1491,
+          "found": 3638,
+          "missed": 25,
+          "seconds": 0.1
+        },
+        "validator": {
+          "answer": "finds-none",
+          "false_alarm_examples": [],
+          "false_alarms": 0,
+          "found": 0,
+          "missed": 3663,
+          "seconds": 0.2
+        },
+        "walk": {
+          "answer": "finds-all",
+          "false_alarm_examples": [],
+          "false_alarms": 0,
+          "found": 3663,
+          "missed": 0,
+          "seconds": 79.3
+        }
+      },
+      "pages_with_an_error": 0,
+      "reference": {
+        "by_class": {
+          "needs-internet": 3663
+        },
+        "by_group": {
+          "other": 3578,
+          "pdf": 85
+        },
+        "items": 3663,
+        "source": "the walk and the click test"
+      },
+      "validator_exit": 0,
+      "validator_other_lines": {
+        "redundant": 5
+      }
+    },
+    "planted": {
+      "click_reasons": {
+        "http 200": 19,
+        "http 302": 1,
+        "http 404": 1,
+        "no response in 5 s": 4
+      },
+      "clicks_with_no_result": 0,
+      "html_pages": 19,
+      "links_clicked": 25,
+      "load_reasons": {
+        "frame-src: refused by the policy": 1,
+        "image: csp": 2,
+        "image: http 404": 1,
+        "img-src: refused by the policy": 2,
+        "link: external address": 4,
+        "media-src: refused by the policy": 1,
+        "script-src-elem: refused by the policy": 1,
+        "script: csp": 1,
+        "style-src-elem: refused by the policy": 1,
+        "stylesheet: csp": 1
+      },
+      "methods": {
+        "click-test": {
+          "answer": "finds-some",
+          "false_alarm_examples": [],
+          "false_alarms": 0,
+          "found": 5,
+          "missed": 7,
+          "seconds": 5.3
+        },
+        "link-scan": {
+          "answer": "finds-some",
+          "false_alarm_examples": [],
+          "false_alarms": 0,
+          "found": 8,
+          "missed": 4,
+          "seconds": 0.0
+        },
+        "validator": {
+          "answer": "finds-some",
+          "false_alarm_examples": [],
+          "false_alarms": 0,
+          "found": 6,
+          "missed": 6,
+          "seconds": 0.0
+        },
+        "walk": {
+          "answer": "finds-some",
+          "false_alarm_examples": [],
+          "false_alarms": 0,
+          "found": 11,
+          "missed": 1,
+          "seconds": 0.5
+        }
+      },
+      "pages_with_an_error": 0,
+      "reference": {
+        "by_class": {
+          "missing": 2,
+          "needs-internet": 10
+        },
+        "by_group": {
+          "other": 9,
+          "pdf": 3
+        },
+        "items": 12,
+        "source": "the planted cases"
+      },
+      "validator_exit": 1,
+      "validator_other_lines": {}
+    }
+  },
+  "isolation_check": "pass",
+  "run_id": "detect-20261207T153110Z"
+}

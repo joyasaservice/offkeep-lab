@@ -5,7 +5,7 @@ The lab is one disposable VM, its firewall rules and the application recipes.
 | Folder | Content |
 | --- | --- |
 | `lab/vm/` | The scripts that make, start and stop the VM. They run on the Mac. One script, `guest-prepare.sh`, runs in the VM and installs the tools. |
-| `lab/network/` | The firewall rules and the local host names. They apply in the VM. |
+| `lab/network/` | The firewall rules. They apply in the VM. |
 | `lab/apps/` | One Compose recipe for each application |
 | `lab/state/` | The VM disk, the SSH key and the application data. Git ignores this folder. |
 
@@ -28,7 +28,7 @@ Run each command on the Mac, in the repository root.
 lab/vm/prepare.sh       # download and verify the pinned image, make the disk, the SSH key and the cloud-init seed
 lab/vm/start.sh         # boot in the background, then wait for SSH and cloud-init
 lab/vm/sync.sh push     # copy this checkout to /home/lab/offkeep-lab in the VM
-lab/vm/ssh.sh 'cd offkeep-lab && lab/vm/guest-prepare.sh'   # install uv, the Python packages and Chromium
+lab/vm/ssh.sh 'cd offkeep-lab && lab/vm/guest-prepare.sh kiwix'   # install uv, zimcheck, the Python packages, Chromium and the kiwix image
 lab/vm/sync.sh pull     # copy each experiments/<name>/results/ folder to the Mac
 lab/vm/stop.sh
 ```
@@ -64,7 +64,7 @@ The script runs only if `/etc/offkeep-lab-vm` exists. Cloud-init writes that fil
 
 | Recipe | Used by | What it does |
 | --- | --- | --- |
-| `lab/apps/kiwix/` | `detect` | `kiwix-serve` 3.8.2 serves `planted.zim` and `cyborg.zim` at `http://kiwix.lab:8090/` |
+| `lab/apps/kiwix/` | `detect` | `kiwix-serve` 3.8.2 serves `planted.zim` and `cyborg.zim` at `http://127.0.0.1:8090/` in the VM. `prepare.sh` gets the pinned image while the VM is connected. |
 
 ## Verified on 2026-12-04
 

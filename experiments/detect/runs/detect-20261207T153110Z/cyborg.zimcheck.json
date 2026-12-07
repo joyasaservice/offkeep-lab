@@ -1,0 +1,56 @@
+{
+  "zimcheck_version" : "3.8.0",
+  "checks" : [
+    "checksum",
+    "integrity",
+    "empty",
+    "metadata",
+    "favicon",
+    "main_page",
+    "redundant",
+    "url_internal",
+    "url_external",
+    "url_empty",
+    "redirect"
+  ],
+  "file_name" : "/home/lab/offkeep-lab/lab/state/apps/kiwix/serve/cyborg.zim",
+  "file_uuid" : "42b423bd-cb22-b67a-5daa-915ade709ea1",
+  "logs" : [
+    {
+      "check" : "redundant",
+      "level" : "WARNING",
+      "message" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png and _assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Books.png",
+      "path1" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png",
+      "path2" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Books.png"
+    },
+    {
+      "check" : "redundant",
+      "level" : "WARNING",
+      "message" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png and _assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Cyborg-anthro-logo.png",
+      "path1" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png",
+      "path2" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Cyborg-anthro-logo.png"
+    },
+    {
+      "check" : "redundant",
+      "level" : "WARNING",
+      "message" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png and _assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Links.png",
+      "path1" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png",
+      "path2" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Links.png"
+    },
+    {
+      "check" : "redundant",
+      "level" : "WARNING",
+      "message" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png and _assets_/0fad3ba19dcc525095c4eb5ca1969ed1/News-logo.png",
+      "path1" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png",
+      "path2" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/News-logo.png"
+    },
+    {
+      "check" : "redundant",
+      "level" : "WARNING",
+      "message" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png and _assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Popular.png",
+      "path1" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Articles.png",
+      "path2" : "_assets_/0fad3ba19dcc525095c4eb5ca1969ed1/Popular.png"
+    }
+  ],
+  "status" : true
+}

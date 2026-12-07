@@ -40,7 +40,7 @@ def set_mode(root: Path, mode: str) -> None:
     """observe (log WAN connections), isolate (log and drop) or off."""
     require_lab_vm()
     subprocess.run(
-        ["sudo", str(root / "environments" / "lab" / "isolation.sh"), mode],
+        ["sudo", str(root / "lab" / "network" / "isolation.sh"), mode],
         check=True,
         capture_output=True,
         text=True,

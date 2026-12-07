@@ -1,11 +1,14 @@
-# detect: which method finds content that fails offline?
+# detect: which items that do not open offline does `zimcheck` not report, and which method finds them?
 
-- Status: `not-run` in this lab
+- Status: `run` in this lab. The last run is `detect-20261207T153110Z`.
 
 ## Question
 
 A reader opens a ZIM archive with no internet. Some links do not open, and some files of a page do not load.
-Which method tells an operator which items of the archive need the internet?
+`zimcheck` of zim-tools is the validator that openZIM gives to check an archive.
+
+1. Which of these items does `zimcheck` not report?
+2. Which method finds them?
 
 ## What it shows
 
@@ -93,22 +96,50 @@ The list has no case for a font, for a form that sends data, or for a request th
 | Method | Tool | Reads |
 | --- | --- | --- |
 | Validator | `zimcheck --all --json` | The archive file |
-| Link scan | Text search for `http` links in each HTML entry | The archive file |
-| Walk | Chromium opens each HTML page from `kiwix-serve` | Requests and links on each page |
-| Click test | Chromium clicks each distinct external link one time | The result of each click |
+| Link scan | Text search for `http` and `https` addresses in each HTML entry | The archive file |
+| Walk | Chromium opens each HTML page from `kiwix-serve` | Each file that the page does not load, and each link to an external address |
+| Click test | Chromium clicks each distinct link target one time | The result of each click: a document in 5 seconds, or not. The result applies to each page that has a link to that target. |
+
+`kiwix-serve` sends a content security policy with each page. The browser then refuses each external file, also with the internet on.
+The walk records each refusal as a file that does not load.
+
+With the WAN blocked, a click on an external link gets no answer. The click test waits 5 seconds, then records "does not open".
+The browser reads the pages from `http://127.0.0.1:8090/`. An address with a name is not safe here: the lookup of a local name waits after the blocked lookups of external names.
+
+## Files
+
+| File | Content |
+| --- | --- |
+| `archives.toml` | The origin of each archive, and the address and the SHA-256 of `cyborg.zim` |
+| `run.py` | The runner: `prepare` gets `cyborg.zim`, and `run` does the 4 methods and writes the results |
+| `browser.py` | The walk, the click test and the browser probe of the isolation check |
+| `src/offkeep_lab/detect.py` | The validator report, the link scan and the scores |
 
 ## Procedure
 
-1. Build `planted.zim`, then verify the SHA-256 of `cyborg.zim`.
-2. Run the validator and the link scan on each archive.
-3. Run the walk and the click test on each archive.
-4. Build the list and the table for each archive.
+1. Start the VM and copy the checkout: `lab/vm/start.sh`, then `lab/vm/sync.sh push`.
+2. Prepare the VM while it is connected. These commands run in the VM, in the checkout:
+
+   ```sh
+   lab/vm/guest-prepare.sh kiwix
+   uv run --locked python experiments/detect/run.py prepare
+   ```
+
+   The second command downloads `cyborg.zim` and verifies its SHA-256.
+3. Run the experiment in the VM:
+
+   ```sh
+   uv run --locked python experiments/detect/run.py run
+   ```
+
+   The runner builds `planted.zim`, blocks the WAN, runs the 4 methods on each archive and removes the block.
+4. Copy the results to the Mac: `lab/vm/sync.sh pull`.
 5. Do the manual check on the Mac: open 5 listed pages of `cyborg.zim` in Kiwix.app and in Zimi.app with the network off.
 
 ## Conditions
 
-Each step runs in N1: the WAN is blocked and verified, and the browser starts with a new profile.
-The run is valid only if the isolation probes pass before and after the walk and the click test.
+Each step of the run is in N1: the WAN is blocked and verified, and each browser method starts with a new profile.
+The run is valid only if the isolation probes pass before and after the 4 methods.
 
 ## Results
 

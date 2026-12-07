@@ -8,5 +8,6 @@ origin = "Built in this lab by fixtures/planted-site/build.py"
 [cyborg]
 file = "cyborg.zim"
 origin = "Official openZIM release cyborganthropology.com_en_all_maxi_2026-10.zim, mwoffliner 2.1.0, 2026-10-02"
+url = "https://download.kiwix.org/zim/other/cyborganthropology.com_en_all_maxi_2026-10.zim"
 bytes = 6958653
 sha256 = "48cfa7683fb075c61e1b1c6b4c0561cde5249d652d21a15304d8cccee7215ad8"

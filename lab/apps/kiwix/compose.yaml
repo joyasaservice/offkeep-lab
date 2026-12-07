@@ -1,4 +1,4 @@
-# kiwix-serve, which serves ZIM archives over HTTP at http://kiwix.lab:8090/.
+# kiwix-serve, which serves ZIM archives over HTTP at http://127.0.0.1:8090/ in the VM.
 # It reads the archives from lab/state/apps/kiwix/serve/. The list below is the 2 archives of `detect`.
 name: offkeep-kiwix
 
@@ -11,8 +11,6 @@ services:
       - ../../state/apps/kiwix/serve:/data:ro
     ports:
       - "8090:8080"
-    extra_hosts:
-      - "kiwix.lab:host-gateway"
     healthcheck:
       test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/"]
       interval: 5s

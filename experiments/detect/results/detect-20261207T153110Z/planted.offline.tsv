@@ -1,0 +1,13 @@
+page	target	class	group	case	validator	link-scan	walk	click-test
+case-external-citation	//external.example/cited-page.html	needs-internet	other	external-citation	missed	found	found	found
+case-external-css-image	//external.example/background.png	needs-internet	other	external-css-image	missed	missed	found	missed
+case-external-iframe	//external.example/player.html	needs-internet	other	external-iframe	found	found	found	missed
+case-external-image	//external.example/photo.png	needs-internet	other	external-image	found	found	found	missed
+case-external-link-no-scheme	//external.example/paper-no-scheme.pdf	needs-internet	pdf	external-link-no-scheme	missed	missed	found	found
+case-external-media	//external.example/clip.mp4	needs-internet	other	external-media	found	found	found	missed
+case-external-pdf	//external.example/paper.pdf	needs-internet	pdf	external-pdf	missed	found	found	found
+case-external-script	//external.example/widget.js	needs-internet	other	external-script	found	found	found	missed
+case-external-script-link	//external.example/paper-from-script.pdf	needs-internet	pdf	external-script-link	missed	found	found	found
+case-external-stylesheet	//external.example/style.css	needs-internet	other	external-stylesheet	missed	found	found	missed
+case-missing-image	assets/not-in-archive.png	missing	other	missing-image	found	missed	found	missed
+case-missing-page	not-in-archive	missing	other	missing-page	found	missed	missed	found

@@ -1,0 +1,92 @@
+[
+  {
+    "kind": "link",
+    "page": "case-external-citation",
+    "reason": "external address",
+    "target": "//external.example/cited-page.html"
+  },
+  {
+    "kind": "image",
+    "page": "case-external-css-image",
+    "reason": "csp",
+    "target": "//external.example/background.png"
+  },
+  {
+    "kind": "img-src",
+    "page": "case-external-css-image",
+    "reason": "refused by the policy",
+    "target": "//external.example/background.png"
+  },
+  {
+    "kind": "frame-src",
+    "page": "case-external-iframe",
+    "reason": "refused by the policy",
+    "target": "//external.example/player.html"
+  },
+  {
+    "kind": "image",
+    "page": "case-external-image",
+    "reason": "csp",
+    "target": "//external.example/photo.png"
+  },
+  {
+    "kind": "img-src",
+    "page": "case-external-image",
+    "reason": "refused by the policy",
+    "target": "//external.example/photo.png"
+  },
+  {
+    "kind": "link",
+    "page": "case-external-link-no-scheme",
+    "reason": "external address",
+    "target": "//external.example/paper-no-scheme.pdf"
+  },
+  {
+    "kind": "media-src",
+    "page": "case-external-media",
+    "reason": "refused by the policy",
+    "target": "//external.example/clip.mp4"
+  },
+  {
+    "kind": "link",
+    "page": "case-external-pdf",
+    "reason": "external address",
+    "target": "//external.example/paper.pdf"
+  },
+  {
+    "kind": "script",
+    "page": "case-external-script",
+    "reason": "csp",
+    "target": "//external.example/widget.js"
+  },
+  {
+    "kind": "script-src-elem",
+    "page": "case-external-script",
+    "reason": "refused by the policy",
+    "target": "//external.example/widget.js"
+  },
+  {
+    "kind": "link",
+    "page": "case-external-script-link",
+    "reason": "external address",
+    "target": "//external.example/paper-from-script.pdf"
+  },
+  {
+    "kind": "style-src-elem",
+    "page": "case-external-stylesheet",
+    "reason": "refused by the policy",
+    "target": "//external.example/style.css"
+  },
+  {
+    "kind": "stylesheet",
+    "page": "case-external-stylesheet",
+    "reason": "csp",
+    "target": "//external.example/style.css"
+  },
+  {
+    "kind": "image",
+    "page": "case-missing-image",
+    "reason": "http 404",
+    "target": "assets/not-in-archive.png"
+  }
+]

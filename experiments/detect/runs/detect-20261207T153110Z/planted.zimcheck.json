@@ -1,0 +1,69 @@
+{
+  "zimcheck_version" : "3.8.0",
+  "checks" : [
+    "checksum",
+    "integrity",
+    "empty",
+    "metadata",
+    "favicon",
+    "main_page",
+    "redundant",
+    "url_internal",
+    "url_external",
+    "url_empty",
+    "redirect"
+  ],
+  "file_name" : "/home/lab/offkeep-lab/lab/state/apps/kiwix/serve/planted.zim",
+  "file_uuid" : "08e76629-67d6-6d84-ec71-0982d68484d6",
+  "logs" : [
+    {
+      "check" : "url_external",
+      "level" : "ERROR",
+      "message" : "https://external.example/player.html is an external dependence in article case-external-iframe",
+      "link" : "https://external.example/player.html",
+      "path" : "case-external-iframe"
+    },
+    {
+      "check" : "url_external",
+      "level" : "ERROR",
+      "message" : "https://external.example/photo.png is an external dependence in article case-external-image",
+      "link" : "https://external.example/photo.png",
+      "path" : "case-external-image"
+    },
+    {
+      "check" : "url_external",
+      "level" : "ERROR",
+      "message" : "https://external.example/clip.mp4 is an external dependence in article case-external-media",
+      "link" : "https://external.example/clip.mp4",
+      "path" : "case-external-media"
+    },
+    {
+      "check" : "url_external",
+      "level" : "ERROR",
+      "message" : "https://external.example/widget.js is an external dependence in article case-external-script",
+      "link" : "https://external.example/widget.js",
+      "path" : "case-external-script"
+    },
+    {
+      "check" : "url_internal",
+      "level" : "ERROR",
+      "message" : "Dangling link(s) in article 'case-missing-image':\n  - 'assets/not-in-archive.png' (resolves to 'assets/not-in-archive.png')\n",
+      "links" : [
+        "assets/not-in-archive.png"
+      ],
+      "normalized_link" : "assets/not-in-archive.png",
+      "path" : "case-missing-image"
+    },
+    {
+      "check" : "url_internal",
+      "level" : "ERROR",
+      "message" : "Dangling link(s) in article 'case-missing-page':\n  - 'not-in-archive' (resolves to 'not-in-archive')\n",
+      "links" : [
+        "not-in-archive"
+      ],
+      "normalized_link" : "not-in-archive",
+      "path" : "case-missing-page"
+    }
+  ],
+  "status" : false
+}
