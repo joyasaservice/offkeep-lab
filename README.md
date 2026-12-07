@@ -8,7 +8,7 @@ Experiments on offline ZIM archives. Each experiment answers one question and wr
 | --- | --- | --- |
 | [detect](experiments/detect/README.md) | Which items that do not open offline does `zimcheck` not report, and which method finds them? | `run` |
 | [analytics](experiments/analytics/README.md) | Can Matomo work as an offline analytics tool? | `run` |
-| [updates](experiments/updates/README.md) | Can a device update a ZIM with a small download? | `not-run` |
+| [updates](experiments/updates/README.md) | Can a device update a ZIM with a small download? | `run` |
 
 ## Layout
 

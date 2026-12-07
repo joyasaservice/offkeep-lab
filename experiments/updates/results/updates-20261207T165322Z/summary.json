@@ -1,0 +1,246 @@
+{
+  "installs": [
+    {
+      "ceiling_bytes": 950000000,
+      "cgroup_events": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0
+      },
+      "cgroup_peak_bytes": 938983424,
+      "checks": {
+        "identity": true,
+        "reader": true,
+        "search_order": true,
+        "zimcheck": true
+      },
+      "exit_status": 0,
+      "extra_storage_peak_bytes": 247586816,
+      "only_loopback": true,
+      "outcome": "pass",
+      "package_bytes": 21312720,
+      "rss_sample_peak_bytes": 1288138752,
+      "seconds": 373.86,
+      "service_result": "success",
+      "stage_seconds": {
+        "apply": 0.35,
+        "extract": 25.84,
+        "rebuild": 341.97,
+        "validate": 5.13
+      },
+      "step": "ab"
+    },
+    {
+      "ceiling_bytes": 950000000,
+      "cgroup_events": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0
+      },
+      "cgroup_peak_bytes": 848445440,
+      "checks": {
+        "identity": true,
+        "reader": true,
+        "search_order": true,
+        "zimcheck": true
+      },
+      "exit_status": 0,
+      "extra_storage_peak_bytes": 247631872,
+      "only_loopback": true,
+      "outcome": "pass",
+      "package_bytes": 1378,
+      "rss_sample_peak_bytes": 632610816,
+      "seconds": 332.78,
+      "service_result": "success",
+      "stage_seconds": {
+        "apply": 0.21,
+        "extract": 4.96,
+        "rebuild": 322.53,
+        "validate": 4.59
+      },
+      "step": "bc"
+    },
+    {
+      "ceiling_bytes": 800000000,
+      "cgroup_events": {
+        "high": 0,
+        "low": 0,
+        "max": 559,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0
+      },
+      "cgroup_peak_bytes": 799997952,
+      "checks": {
+        "identity": true,
+        "reader": true,
+        "search_order": true,
+        "zimcheck": true
+      },
+      "exit_status": 0,
+      "extra_storage_peak_bytes": 247988224,
+      "only_loopback": true,
+      "outcome": "pass",
+      "package_bytes": 21312720,
+      "rss_sample_peak_bytes": 727556096,
+      "seconds": 371.76,
+      "service_result": "success",
+      "stage_seconds": {
+        "apply": 0.3,
+        "extract": 24.3,
+        "rebuild": 340.44,
+        "validate": 6.09
+      },
+      "step": "ab"
+    },
+    {
+      "ceiling_bytes": 800000000,
+      "cgroup_events": {
+        "high": 0,
+        "low": 0,
+        "max": 263,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0
+      },
+      "cgroup_peak_bytes": 799997952,
+      "checks": {
+        "identity": true,
+        "reader": true,
+        "search_order": true,
+        "zimcheck": true
+      },
+      "exit_status": 0,
+      "extra_storage_peak_bytes": 247631872,
+      "only_loopback": true,
+      "outcome": "pass",
+      "package_bytes": 1378,
+      "rss_sample_peak_bytes": 655151104,
+      "seconds": 323.65,
+      "service_result": "success",
+      "stage_seconds": {
+        "apply": 0.23,
+        "extract": 5.44,
+        "rebuild": 312.42,
+        "validate": 5.13
+      },
+      "step": "bc"
+    },
+    {
+      "ceiling_bytes": 650000000,
+      "exit_status": 1,
+      "old_release_kept": true,
+      "outcome": "fail",
+      "package_bytes": 21312720,
+      "service_result": "oom-kill",
+      "step": "ab"
+    },
+    {
+      "ceiling_bytes": 500000000,
+      "exit_status": 1,
+      "old_release_kept": true,
+      "outcome": "fail",
+      "package_bytes": 21312720,
+      "service_result": "oom-kill",
+      "step": "ab"
+    }
+  ],
+  "isolation_check": "pass",
+  "methods": {
+    "Full download": {
+      "apply_rss_peak_bytes": 12058624,
+      "apply_seconds_median": 0.17538641999999527,
+      "download_bytes": 137906491,
+      "part_of_full": 1.0,
+      "status": "pass"
+    },
+    "Grouped update": {
+      "download_bytes": 21312720,
+      "part_of_full": 0.15454471972606423,
+      "status": "pass"
+    },
+    "Whole-file patch, xdelta3": {
+      "apply_rss_peak_bytes": 109715456,
+      "apply_seconds_median": 1.6656492699985392,
+      "download_bytes": 115380806,
+      "part_of_full": 0.836659718939553,
+      "status": "pass"
+    },
+    "Whole-file patch, zstd": {
+      "apply_rss_peak_bytes": 273371136,
+      "apply_seconds_median": 0.28879368000343675,
+      "download_bytes": 116555671,
+      "part_of_full": 0.8451790061136426,
+      "status": "pass"
+    }
+  },
+  "packages": {
+    "ab": {
+      "manifest_bytes": 526500,
+      "package_bytes": 21312720,
+      "publish_seconds": 160.5
+    },
+    "bc": {
+      "manifest_bytes": 920,
+      "package_bytes": 1378,
+      "publish_seconds": 46.27
+    }
+  },
+  "run_id": "updates-20261207T165322Z",
+  "small_fixture": {
+    "cases": [
+      {
+        "case": "chain-ab",
+        "ok": true
+      },
+      {
+        "case": "chain-bc",
+        "ok": true
+      },
+      {
+        "case": "extract",
+        "ok": true
+      },
+      {
+        "case": "apply",
+        "ok": true
+      },
+      {
+        "case": "rebuild",
+        "ok": true
+      },
+      {
+        "case": "validate",
+        "ok": true
+      },
+      {
+        "case": "generation",
+        "ok": true
+      },
+      {
+        "case": "current",
+        "ok": true
+      },
+      {
+        "case": "cleanup",
+        "ok": true
+      },
+      {
+        "case": "active-rebuild",
+        "ok": true
+      },
+      {
+        "case": "active-validate",
+        "ok": true
+      }
+    ],
+    "outcome": "pass"
+  },
+  "smallest_passing_ceiling_bytes": 800000000
+}

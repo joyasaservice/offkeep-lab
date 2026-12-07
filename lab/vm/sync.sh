@@ -12,11 +12,11 @@ case "${1:-}" in
       --exclude lab/state --exclude "experiments/*/runs" --exclude "experiments/*/results" \
       "$LAB_ROOT/" "$guest/" ;;
   pull)
-    rsync -a -e "$rsh" --prune-empty-dirs \
+    rsync -a --update -e "$rsh" --prune-empty-dirs \
       --include "*/" --include "*/results/**" --exclude "*" \
       "$guest/experiments/" "$LAB_ROOT/experiments/" ;;
   pull-all)
-    rsync -a -e "$rsh" --prune-empty-dirs \
+    rsync -a --update -e "$rsh" --prune-empty-dirs \
       --include "*/" --include "*/results/**" --include "*/runs/**" --exclude "*" \
       "$guest/experiments/" "$LAB_ROOT/experiments/" ;;
   *) fail "usage: $0 push|pull|pull-all" ;;

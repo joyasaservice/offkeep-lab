@@ -1,0 +1,58 @@
+[
+  {
+    "ceiling_bytes": 950000000,
+    "checks": {
+      "identity": true,
+      "reader": true,
+      "search_order": true,
+      "zimcheck": true
+    },
+    "outcome": "pass",
+    "step": "ab"
+  },
+  {
+    "ceiling_bytes": 950000000,
+    "checks": {
+      "identity": true,
+      "reader": true,
+      "search_order": true,
+      "zimcheck": true
+    },
+    "outcome": "pass",
+    "step": "bc"
+  },
+  {
+    "ceiling_bytes": 800000000,
+    "checks": {
+      "identity": true,
+      "reader": true,
+      "search_order": true,
+      "zimcheck": true
+    },
+    "outcome": "pass",
+    "step": "ab"
+  },
+  {
+    "ceiling_bytes": 800000000,
+    "checks": {
+      "identity": true,
+      "reader": true,
+      "search_order": true,
+      "zimcheck": true
+    },
+    "outcome": "pass",
+    "step": "bc"
+  },
+  {
+    "ceiling_bytes": 650000000,
+    "checks": null,
+    "outcome": "fail",
+    "step": "ab"
+  },
+  {
+    "ceiling_bytes": 500000000,
+    "checks": null,
+    "outcome": "fail",
+    "step": "ab"
+  }
+]

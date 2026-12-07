@@ -1,0 +1,11 @@
+# The published releases of the Chemistry chain. `run.py prepare` downloads each file and
+# verifies its SHA-256.
+[july]
+file = "wikipedia_en_chemistry_nopic_2026-07.zim"
+url = "https://download.kiwix.org/zim/wikipedia/wikipedia_en_chemistry_nopic_2026-07.zim"
+sha256 = "3f7c8e07f6eba9991bd370aac3628cb1c2602b5814df7160ba76bbc9d767d8e6"
+
+[october]
+file = "wikipedia_en_chemistry_nopic_2026-10.zim"
+url = "https://download.kiwix.org/zim/wikipedia/wikipedia_en_chemistry_nopic_2026-10.zim"
+sha256 = "ac8efd8737b47de9c2dc0dd1d04e8bac70587ea885423b3a22715c6355d1122b"

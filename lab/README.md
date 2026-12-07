@@ -64,7 +64,7 @@ The script runs only if `/etc/offkeep-lab-vm` exists. Cloud-init writes that fil
 
 | Recipe | Used by | What it does |
 | --- | --- | --- |
-| `lab/apps/kiwix/` | `detect`, `analytics` | `kiwix-serve` 3.8.2 serves each archive in `lab/state/apps/kiwix/serve/` on port 8090. Each runner puts only its own archives there. |
+| `lab/apps/kiwix/` | `detect`, `analytics`, `updates` | `kiwix-serve` 3.8.2 serves each archive in `lab/state/apps/kiwix/serve/` on port 8090. Each runner puts only its own archives there. `updates` uses only the `kiwix-serve` program of the image. |
 | `lab/apps/caddy/` | `analytics` | Caddy 2.10.2 in front of `kiwix-serve`, at `http://kiwix.lab/`. It writes the JSON access log that the 2 analytics tools read. It also serves Matomo. |
 | `lab/apps/offspot/` | `analytics` | Offspot Metrics 0.3.1, as shipped, at `http://metrics.lab:8085/`. One package for each corpus archive. |
 | `lab/apps/matomo/` | `analytics` | Matomo 5.14.3 with MariaDB 11.8.8 in a lean configuration, at `http://matomo.lab:8084/` |

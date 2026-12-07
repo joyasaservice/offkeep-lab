@@ -21,8 +21,14 @@ select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
 
 [tool.pyright]
 include = ["src", "tests", "experiments", "fixtures"]
-# These 2 files are standalone uv scripts with their own lock file.
-exclude = ["fixtures/zim-corpus/build_corpus.py", "experiments/analytics/traffic.py"]
+# These files are standalone uv scripts with their own lock file, and the modules that they import.
+exclude = [
+    "fixtures/zim-corpus/build_corpus.py",
+    "experiments/analytics/traffic.py",
+    "experiments/updates/update_*.py",
+    "experiments/updates/updater_*.py",
+    "experiments/updates/zimlayout.py",
+]
 extraPaths = ["src"]
 pythonVersion = "3.13"
 typeCheckingMode = "strict"

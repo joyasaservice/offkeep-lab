@@ -1,0 +1,8 @@
+# before the run
+3f7c8e07f6eba9991bd370aac3628cb1c2602b5814df7160ba76bbc9d767d8e6  lab/state/fixtures/zim-sources/wikipedia_en_chemistry_nopic_2026-07.zim
+ac8efd8737b47de9c2dc0dd1d04e8bac70587ea885423b3a22715c6355d1122b  lab/state/fixtures/zim-sources/wikipedia_en_chemistry_nopic_2026-10.zim
+6c320a164dd0b5e9e2da72e375c7f28ee78032cb6fdbd3fb7618d35477a2e376  lab/state/updates/kiwix-serve
+# after the run
+3f7c8e07f6eba9991bd370aac3628cb1c2602b5814df7160ba76bbc9d767d8e6  lab/state/fixtures/zim-sources/wikipedia_en_chemistry_nopic_2026-07.zim
+ac8efd8737b47de9c2dc0dd1d04e8bac70587ea885423b3a22715c6355d1122b  lab/state/fixtures/zim-sources/wikipedia_en_chemistry_nopic_2026-10.zim
+6c320a164dd0b5e9e2da72e375c7f28ee78032cb6fdbd3fb7618d35477a2e376  lab/state/updates/kiwix-serve
