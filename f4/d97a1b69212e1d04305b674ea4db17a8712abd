@@ -1,0 +1,38 @@
+experiments/detect/results/detect-20261207T194646Z/manifest.json
+  s_a1740bc5c9dfd5::t_a03f568c7dea12 1-318
+experiments/detect/run.py
+  s_a1740bc5c9dfd5::t_8f9d0e2698c561 188,225-226
+  s_a1740bc5c9dfd5::t_9b6eb1ce48bf67 117,142
+experiments/detect/README.md
+  s_a1740bc5c9dfd5::t_c628486723f703 3-8
+  s_a1740bc5c9dfd5::t_4f0c3dfd639dc1 112-113
+experiments/detect/results/detect-20261207T194646Z/planted.offline.tsv
+  s_a1740bc5c9dfd5::t_a03f568c7dea12 1-13
+experiments/detect/browser.py
+  s_a1740bc5c9dfd5::t_9b6eb1ce48bf67 21-22,150-151,153,196-220
+experiments/detect/results/detect-20261207T194646Z/summary.json
+  s_a1740bc5c9dfd5::t_a03f568c7dea12 1-186
+experiments/detect/results/detect-20261207T194646Z/cyborg.offline.tsv
+  s_a1740bc5c9dfd5::t_a03f568c7dea12 1-3664
+experiments/detect/results/detect-20261207T153110Z/report.md
+  s_a1740bc5c9dfd5::t_f17c493b35287e 50-67
+experiments/detect/results/detect-20261207T194646Z/report.md
+  s_a1740bc5c9dfd5::t_c628486723f703 54-74
+  s_a1740bc5c9dfd5::t_a03f568c7dea12 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "f4d97a1b69212e1d04305b674ea4db17a8712abd",
+  "prompts": {},
+  "sessions": {
+    "s_a1740bc5c9dfd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d981d3d8-99a4-4de1-a42b-d491d2402444",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "solsarratea <ssarratea@mailbox.org>"
+    }
+  }
+}
