@@ -1,0 +1,63 @@
+src/offkeep_lab/detect.py
+  s_a1740bc5c9dfd5::t_46dd52cdccd183 1-5,7-18,20-38,40-78,86,88-137
+  s_a1740bc5c9dfd5::t_441ad39d1c70d6 6,19,39,79-85,87
+lab/vm/guest-prepare.sh
+  s_a1740bc5c9dfd5::t_eb5b0d350a545e 21-27
+  s_a1740bc5c9dfd5::t_441ad39d1c70d6 2
+  s_a1740bc5c9dfd5::t_3e2f679c381137 28-30
+experiments/detect/results/detect-20261207T144441Z/cyborg.offline.tsv
+  s_a1740bc5c9dfd5::t_62699842014ae1 1-3665
+experiments/detect/results/detect-20261207T144441Z/manifest.json
+  s_a1740bc5c9dfd5::t_62699842014ae1 1-316
+experiments/detect/archives.toml
+  s_a1740bc5c9dfd5::t_eb5b0d350a545e 11
+experiments/detect/browser.py
+  s_a1740bc5c9dfd5::t_985a1d054cd16a 98-100
+  s_a1740bc5c9dfd5::t_441ad39d1c70d6 54-55,137
+  s_a1740bc5c9dfd5::t_ca2a7cc4d0667f 1-21,38-53,56-77,79-97,101-118,120,122,124-136,138-220
+  s_a1740bc5c9dfd5::t_56a7296a40536e 22-37,78,119,121,123
+experiments/detect/README.md
+  s_a1740bc5c9dfd5::t_34fd9cce150a05 96-97,100-103,105-113,117-133,138-139
+  s_a1740bc5c9dfd5::t_c414b0d121bbf3 98,104
+  s_a1740bc5c9dfd5::t_21c81e306a00ba 99
+experiments/detect/results/detect-20261207T144441Z/report.md
+  s_a1740bc5c9dfd5::t_c414b0d121bbf3 50-61
+  s_a1740bc5c9dfd5::t_62699842014ae1 1-49
+experiments/detect/results/detect-20261207T144441Z/summary.json
+  s_a1740bc5c9dfd5::t_62699842014ae1 1-185
+src/offkeep_lab/isolation.py
+  s_a1740bc5c9dfd5::t_eb5b0d350a545e 43
+experiments/detect/run.py
+  s_a1740bc5c9dfd5::t_441ad39d1c70d6 47-49,98,107,114,120,122,125,128
+  s_a1740bc5c9dfd5::t_aa7593d3ea39ab 1-46,50-97,99-106,108-113,115-119,121,123-124,126-127,129-363
+lab/vm/pins.env
+  s_a1740bc5c9dfd5::t_eb5b0d350a545e 13-16
+lab/apps/kiwix/compose.yaml
+  s_a1740bc5c9dfd5::t_441ad39d1c70d6 1
+experiments/detect/results/detect-20261207T144441Z/planted.offline.tsv
+  s_a1740bc5c9dfd5::t_62699842014ae1 1-13
+tests/test_detect.py
+  s_a1740bc5c9dfd5::t_441ad39d1c70d6 19,27-29,39,53-54,59-61
+  s_a1740bc5c9dfd5::t_46dd52cdccd183 1-18,20-26,30-38,40-52,55-58,62-107
+lab/apps/kiwix/prepare.sh
+  s_a1740bc5c9dfd5::t_eb5b0d350a545e 1-6
+lab/README.md
+  s_a1740bc5c9dfd5::t_441ad39d1c70d6 8,67
+  s_a1740bc5c9dfd5::t_186455c3827a1e 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "ce78e26f328803d629bc1f05bd1c407051109f6f",
+  "prompts": {},
+  "sessions": {
+    "s_a1740bc5c9dfd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d981d3d8-99a4-4de1-a42b-d491d2402444",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "solsarratea <ssarratea@mailbox.org>"
+    }
+  }
+}
