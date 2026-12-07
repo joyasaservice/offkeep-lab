@@ -1,0 +1,65 @@
+experiments/detect/README.md
+  s_a1740bc5c9dfd5::t_be85a75c93310f 1,9-11
+  s_a1740bc5c9dfd5::t_1639a154e4102b 3,8
+experiments/detect/run.py
+  s_a1740bc5c9dfd5::t_f236eacd144fec 259-263
+experiments/detect/results/detect-20261207T153110Z/report.md
+  s_a1740bc5c9dfd5::t_25886e77c0b03c 1-49
+  s_a1740bc5c9dfd5::t_4136ab3f5288e5 50-67
+experiments/detect/results/detect-20261207T153110Z/cyborg.offline.tsv
+  s_a1740bc5c9dfd5::t_25886e77c0b03c 1-3664
+experiments/detect/results/detect-20261207T153110Z/manifest.json
+  s_a1740bc5c9dfd5::t_25886e77c0b03c 1-318
+experiments/detect/results/detect-20261207T153110Z/planted.offline.tsv
+  s_a1740bc5c9dfd5::t_25886e77c0b03c 1-13
+README.md
+  s_a1740bc5c9dfd5::t_be85a75c93310f 9
+experiments/detect/results/detect-20261207T153110Z/summary.json
+  s_a1740bc5c9dfd5::t_25886e77c0b03c 1-185
+experiments/detect/runs/detect-20261207T153110Z/cyborg.clicks-no-result.json
+  s_a1740bc5c9dfd5::t_b4582f32b3e680 1-7628
+experiments/detect/runs/detect-20261207T153110Z/cyborg.clicks.json
+  s_a1740bc5c9dfd5::t_10dd1d5237465c 1-26642
+experiments/detect/runs/detect-20261207T153110Z/cyborg.page-errors.json
+  s_a1740bc5c9dfd5::t_fe11b508c70a87 1
+experiments/detect/runs/detect-20261207T153110Z/cyborg.reports.json
+  s_a1740bc5c9dfd5::t_08eac008fa4ca3 1-45285
+experiments/detect/runs/detect-20261207T153110Z/cyborg.walk.json
+  s_a1740bc5c9dfd5::t_8a268b5e381025 1-23210
+experiments/detect/runs/detect-20261207T153110Z/cyborg.zimcheck.json
+  s_a1740bc5c9dfd5::t_f9ecdc9cc2ae1d 1-56
+experiments/detect/runs/detect-20261207T153110Z/planted.clicks-no-result.json
+  s_a1740bc5c9dfd5::t_dda72780b99773 1
+experiments/detect/runs/detect-20261207T153110Z/planted.clicks.json
+  s_a1740bc5c9dfd5::t_2b5ca3a85cdc50 1-152
+experiments/detect/runs/detect-20261207T153110Z/planted.page-errors.json
+  s_a1740bc5c9dfd5::t_883c112b39d571 1
+experiments/detect/runs/detect-20261207T153110Z/planted.reports.json
+  s_a1740bc5c9dfd5::t_79a59d902ca071 1-130
+experiments/detect/runs/detect-20261207T153110Z/planted.walk.json
+  s_a1740bc5c9dfd5::t_230d0a7205e90e 1-92
+experiments/detect/runs/detect-20261207T153110Z/planted.zimcheck.json
+  s_a1740bc5c9dfd5::t_c02b803a7bed9e 1-69
+experiments/detect/runs/fixture/external/cited-page.html
+  s_a1740bc5c9dfd5::t_79302411554fd8 1-5
+experiments/detect/runs/fixture/external/external.pdf
+  s_a1740bc5c9dfd5::t_e8903f1fc2f8c6 1-32
+experiments/detect/runs/fixture/planted.sha256
+  s_a1740bc5c9dfd5::t_87f81ad6b53af7 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "a44a9e4fcbca85f58b270981667ea2ef7c01e40a",
+  "prompts": {},
+  "sessions": {
+    "s_a1740bc5c9dfd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d981d3d8-99a4-4de1-a42b-d491d2402444",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "solsarratea <ssarratea@mailbox.org>"
+    }
+  }
+}
