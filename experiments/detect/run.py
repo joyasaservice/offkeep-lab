@@ -114,9 +114,7 @@ async def examine(chromium: Browser, name: str, path: Path, raw: Path) -> dict[s
     print(f"{name}: walk done, {len(walked.links)} link targets", flush=True)
 
     started = time.perf_counter()
-    context = await chromium.new_context()
-    clicks = await browsing.click_test(context, book_url, walked.links)
-    await context.close()
+    clicks = await browsing.click_test(chromium, book_url, walked.links)
     # One click tests one target. The result applies to each page that has a link to it.
     reports["click-test"] = {
         Finding(page, row["target"], klass_of(row["target"]))
@@ -141,6 +139,7 @@ async def examine(chromium: Browser, name: str, path: Path, raw: Path) -> dict[s
         "clicks": len(clicks),
         "clicks_with_no_result": [row for row in clicks if row["opens"] is None],
         "click_reasons": dict(Counter(str(row["reason"]) for row in clicks).most_common()),
+        "clicks_in_second_pass": sum(row["passes"] == 2 for row in clicks),
         "load_reasons": dict(
             Counter(f"{row['kind']}: {row['reason']}" for row in walked.evidence).most_common()
         ),
@@ -186,6 +185,7 @@ def tables(name: str, data: dict[str, Any]) -> tuple[dict[str, Any], list[dict[s
         },
         "methods": methods,
         "links_clicked": data["clicks"],
+        "clicks_in_second_pass": data["clicks_in_second_pass"],
         "clicks_with_no_result": len(data["clicks_with_no_result"]),
         "click_reasons": data["click_reasons"],
         "load_reasons": data["load_reasons"],
@@ -222,6 +222,8 @@ def report(run_id: str, check: str, summary: dict[str, Any], rows: dict[str, Any
             f"- By class: {json.dumps(reference['by_class'], sort_keys=True)}",
             f"- By group: {json.dumps(reference['by_group'], sort_keys=True)}",
             f"- Links that the click test clicked: {archive['links_clicked']}",
+            f"- Clicks that needed a second pass: {archive['clicks_in_second_pass']}",
+            f"- Clicks with no result after 2 passes: {archive['clicks_with_no_result']}",
             "",
             "| Method | Found | Missed | False alarms | Answer | Seconds |",
             "| --- | --- | --- | --- | --- | --- |",

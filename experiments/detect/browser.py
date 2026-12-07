@@ -18,6 +18,8 @@ CLICK_WAIT_SECONDS = 5.0
 PROBE_TIMEOUT_MS = 8_000
 WALK_PAGES_AT_ONCE = 8
 CLICKS_AT_ONCE = 16
+CLICKS_PER_CONTEXT = 64
+SECOND_PASS_AT_ONCE = 4
 LINKS = "a[href], area[href]"
 # kiwix-serve sends a content security policy. The browser refuses some external files with no
 # request, so the walk also records each refusal.
@@ -145,10 +147,10 @@ async def walk(context: BrowserContext, book_url: str, paths: list[str]) -> Walk
     return result
 
 
-async def click_test(
-    context: BrowserContext, book_url: str, links: dict[str, tuple[str, str]]
+async def _click_pass(
+    context: BrowserContext, book_url: str, links: dict[str, tuple[str, str]], at_once: int
 ) -> list[dict[str, Any]]:
-    """Click each distinct link target one time. Record if the browser gets a document."""
+    """Click each link of `links` one time in this context."""
     rows: list[dict[str, Any]] = []
 
     async def one(item: tuple[str, tuple[str, str]]) -> None:
@@ -191,8 +193,31 @@ async def click_test(
             await page.close()
         rows.append({"page": path, "target": target, "opens": opens, "reason": reason})
 
-    await _together(links.items(), CLICKS_AT_ONCE, one)
-    return sorted(rows, key=lambda row: (row["page"], row["target"]))
+    await _together(links.items(), at_once, one)
+    return rows
+
+
+async def click_test(
+    browser: Browser, book_url: str, links: dict[str, tuple[str, str]]
+) -> list[dict[str, Any]]:
+    """Click each distinct link target one time. Record if the browser gets a document.
+
+    A click on a blocked external address leaves a connection that waits. Each browser context
+    has its own connections, so each batch of clicks gets a new context. Then each click with no
+    result gets a second pass, with fewer clicks at one time. `passes` is 1 or 2.
+    """
+    items = list(links.items())
+    done: dict[str, dict[str, Any]] = {}
+    for attempt, at_once in ((1, CLICKS_AT_ONCE), (2, SECOND_PASS_AT_ONCE)):
+        todo = [(target, link) for target, link in items if target not in done]
+        for start in range(0, len(todo), CLICKS_PER_CONTEXT):
+            context = await browser.new_context()
+            batch = dict(todo[start : start + CLICKS_PER_CONTEXT])
+            for row in await _click_pass(context, book_url, batch, at_once):
+                if row["opens"] is not None or attempt == 2:
+                    done[row["target"]] = row | {"passes": attempt}
+            await context.close()
+    return sorted(done.values(), key=lambda row: (row["page"], row["target"]))
 
 
 async def probe(browser: Browser, local_url: str, external_url: str) -> list[dict[str, Any]]:

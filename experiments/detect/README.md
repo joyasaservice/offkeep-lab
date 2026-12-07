@@ -1,6 +1,11 @@
 # detect: which items that do not open offline does `zimcheck` not report, and which method finds them?
 
-- Status: `run` in this lab. The last run is `detect-20261207T153110Z`.
+- Status: `run` in this lab, 2 times.
+
+| Run | Click test |
+| --- | --- |
+| `detect-20261207T153110Z` | One pass, with one browser context. 1271 of 4440 clicks on `cyborg.zim` have no result. |
+| `detect-20261207T194646Z` | A new browser context for each batch of 64 clicks, and a second pass. Each click has a result. |
 
 ## Question
 
@@ -104,6 +109,8 @@ The list has no case for a font, for a form that sends data, or for a request th
 The walk records each refusal as a file that does not load.
 
 With the WAN blocked, a click on an external link gets no answer. The click test waits 5 seconds, then records "does not open".
+A click on a blocked address leaves a connection that waits, so each batch of 64 clicks gets a new browser context.
+A click with no result gets a second pass, with 4 clicks at one time.
 The browser reads the pages from `http://127.0.0.1:8090/`. An address with a name is not safe here: the lookup of a local name waits after the blocked lookups of external names.
 
 ## Files

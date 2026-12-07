@@ -1,0 +1,318 @@
+{
+  "archives": {
+    "cyborg": {
+      "bytes": 6958653,
+      "file": "cyborg.zim",
+      "origin": "Official openZIM release cyborganthropology.com_en_all_maxi_2026-10.zim, mwoffliner 2.1.0, 2026-10-02",
+      "sha256": "48cfa7683fb075c61e1b1c6b4c0561cde5249d652d21a15304d8cccee7215ad8"
+    },
+    "planted": {
+      "bytes": 63706,
+      "file": "planted.zim",
+      "origin": "Built in this lab by fixtures/planted-site/build.py",
+      "sha256": "b2d8fee90f310179b21d8faa145438ac0d92752f9a74be3c3ffbbf2e3e0f2e86"
+    }
+  },
+  "browser": {
+    "click_wait_seconds": 5.0,
+    "clicks_at_once": 16,
+    "load_timeout_ms": 15000,
+    "walk_pages_at_once": 8
+  },
+  "condition": "N1",
+  "finished": "2026-12-07T20:24:17Z",
+  "git": {
+    "diff": null,
+    "revision": null,
+    "status": null
+  },
+  "images": [
+    {
+      "image": "ghcr.io/kiwix/kiwix-serve:3.8.2@sha256:e478554a9920412eeb5ce1d73f24e4b28445ebed233187cdd03c623c32be46a5",
+      "repo_digests": [
+        "ghcr.io/kiwix/kiwix-serve@sha256:e478554a9920412eeb5ce1d73f24e4b28445ebed233187cdd03c623c32be46a5"
+      ],
+      "service": "kiwix"
+    }
+  ],
+  "isolation": {
+    "after": {
+      "probes": [
+        {
+          "boundary": "vm-host",
+          "exit": 124,
+          "kind": "external-ipv4-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "1.1.1.1:443"
+        },
+        {
+          "boundary": "vm-host",
+          "exit": 124,
+          "kind": "external-ipv4-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "9.9.9.9:443"
+        },
+        {
+          "boundary": "vm-host",
+          "exit": 124,
+          "kind": "external-ipv6-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "2606:4700:4700::1111:443"
+        },
+        {
+          "addresses": [],
+          "boundary": "vm-host",
+          "exit": 124,
+          "kind": "external-dns",
+          "reachable": false,
+          "target": "example.org"
+        },
+        {
+          "boundary": "vm-host",
+          "exit": 0,
+          "kind": "local-tcp",
+          "reachable": true,
+          "stderr": "",
+          "target": "127.0.0.1:8090"
+        },
+        {
+          "boundary": "vm-host",
+          "exit": 9,
+          "kind": "external-dns-direct",
+          "reachable": false,
+          "target": "example.org@1.1.1.1"
+        },
+        {
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 124,
+          "kind": "external-ipv4-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "1.1.1.1:443",
+          "via": "sidecar"
+        },
+        {
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 124,
+          "kind": "external-ipv4-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "9.9.9.9:443",
+          "via": "sidecar"
+        },
+        {
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 1,
+          "kind": "external-ipv6-tcp",
+          "reachable": false,
+          "stderr": "bash: connect: Network is unreachable\nbash: line 1: /dev/tcp/2606:4700:4700::1111/443: Network is unreachable",
+          "target": "2606:4700:4700::1111:443",
+          "via": "sidecar"
+        },
+        {
+          "addresses": [],
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 124,
+          "kind": "external-dns",
+          "reachable": false,
+          "target": "example.org",
+          "via": "sidecar"
+        },
+        {
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 1,
+          "kind": "local-info",
+          "reachable": false,
+          "stderr": "bash: connect: Connection refused\nbash: line 1: /dev/tcp/127.0.0.1/8090: Connection refused",
+          "target": "127.0.0.1:8090",
+          "via": "sidecar"
+        },
+        {
+          "boundary": "browser",
+          "detail": "",
+          "kind": "browser-local",
+          "reachable": true,
+          "target": "http://127.0.0.1:8090/"
+        },
+        {
+          "boundary": "browser",
+          "detail": "Page.goto: Timeout 8000ms exceeded.",
+          "kind": "browser-external",
+          "reachable": false,
+          "target": "https://example.org/"
+        }
+      ],
+      "problems": [],
+      "verified": true
+    },
+    "before": {
+      "probes": [
+        {
+          "boundary": "vm-host",
+          "exit": 124,
+          "kind": "external-ipv4-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "1.1.1.1:443"
+        },
+        {
+          "boundary": "vm-host",
+          "exit": 124,
+          "kind": "external-ipv4-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "9.9.9.9:443"
+        },
+        {
+          "boundary": "vm-host",
+          "exit": 124,
+          "kind": "external-ipv6-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "2606:4700:4700::1111:443"
+        },
+        {
+          "addresses": [],
+          "boundary": "vm-host",
+          "exit": 124,
+          "kind": "external-dns",
+          "reachable": false,
+          "target": "example.org"
+        },
+        {
+          "boundary": "vm-host",
+          "exit": 0,
+          "kind": "local-tcp",
+          "reachable": true,
+          "stderr": "",
+          "target": "127.0.0.1:8090"
+        },
+        {
+          "boundary": "vm-host",
+          "exit": 9,
+          "kind": "external-dns-direct",
+          "reachable": false,
+          "target": "example.org@1.1.1.1"
+        },
+        {
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 124,
+          "kind": "external-ipv4-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "1.1.1.1:443",
+          "via": "sidecar"
+        },
+        {
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 124,
+          "kind": "external-ipv4-tcp",
+          "reachable": false,
+          "stderr": "",
+          "target": "9.9.9.9:443",
+          "via": "sidecar"
+        },
+        {
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 1,
+          "kind": "external-ipv6-tcp",
+          "reachable": false,
+          "stderr": "bash: connect: Network is unreachable\nbash: line 1: /dev/tcp/2606:4700:4700::1111/443: Network is unreachable",
+          "target": "2606:4700:4700::1111:443",
+          "via": "sidecar"
+        },
+        {
+          "addresses": [],
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 124,
+          "kind": "external-dns",
+          "reachable": false,
+          "target": "example.org",
+          "via": "sidecar"
+        },
+        {
+          "boundary": "container:offkeep-kiwix-kiwix-1",
+          "exit": 1,
+          "kind": "local-info",
+          "reachable": false,
+          "stderr": "bash: connect: Connection refused\nbash: line 1: /dev/tcp/127.0.0.1/8090: Connection refused",
+          "target": "127.0.0.1:8090",
+          "via": "sidecar"
+        },
+        {
+          "boundary": "browser",
+          "detail": "",
+          "kind": "browser-local",
+          "reachable": true,
+          "target": "http://127.0.0.1:8090/"
+        },
+        {
+          "boundary": "browser",
+          "detail": "Page.goto: Timeout 8000ms exceeded.",
+          "kind": "browser-external",
+          "reachable": false,
+          "target": "https://example.org/"
+        }
+      ],
+      "problems": [],
+      "verified": true
+    }
+  },
+  "machine": {
+    "compose": "2.26.1-4",
+    "cpus": "4",
+    "disk": "1B-blocks       Used       Avail\n25149710336 6131367936 17945350144",
+    "docker": "26.1.5+dfsg1",
+    "kernel": "6.12.117+deb13-arm64",
+    "machine": "aarch64",
+    "memory_bytes": 6206582784,
+    "os_release": {
+      "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+      "VERSION_ID": "13"
+    },
+    "platform": "Linux-6.12.117+deb13-arm64-aarch64-with-glibc2.41",
+    "python": "3.13.5",
+    "uv": "uv 0.13.4 (aarch64-unknown-linux-gnu)"
+  },
+  "network": {
+    "docker_networks": "NETWORK ID     NAME                      DRIVER    SCOPE\n357a22fbe6e3   bridge                    bridge    local\nd3816b71fdff   host                      host      local\n19e48cd03fa8   none                      null      local\n7c121159c550   offkeep-kiwix_default     bridge    local\n5d95393eafc3   offkeep-matomo_default    bridge    local\nfebd1456d95f   offkeep-offspot_default   bridge    local\n",
+    "ip6_route": "fe80::/64 dev enp0s1 proto kernel metric 256 pref medium\nfe80::/64 dev docker0 proto kernel metric 256 linkdown pref medium\nfe80::/64 dev br-5d95393eafc3 proto kernel metric 256 pref medium\nfe80::/64 dev br-febd1456d95f proto kernel metric 256 linkdown pref medium\nfe80::/64 dev vethf9dcfe7 proto kernel metric 256 pref medium\nfe80::/64 dev veth77d6cc8 proto kernel metric 256 pref medium\nfe80::/64 dev veth6d5e620 proto kernel metric 256 pref medium\nfe80::/64 dev br-7c121159c550 proto kernel metric 256 pref medium\nfec0::/64 dev enp0s1 proto ra metric 100 expires 86065sec pref medium\ndefault nhid 3517129515 via fe80::2 dev enp0s1 proto ra metric 100 expires 1465sec pref medium\n",
+    "ip_addr": "lo               UNKNOWN        127.0.0.1/8 ::1/128 \nenp0s1           UP             10.0.2.15/24 metric 100 fec0::5054:ff:fe12:3456/64 fe80::5054:ff:fe12:3456/64 \ndocker0          DOWN           172.17.0.1/16 fe80::42:28ff:fedc:ee5/64 \nbr-5d95393eafc3  UP             172.23.0.1/16 fe80::42:1fff:fe3d:6ef6/64 \nbr-febd1456d95f  DOWN           172.24.0.1/16 fe80::42:2eff:fe32:299a/64 \nvethf9dcfe7@if69 UP             fe80::ec8d:36ff:fe94:2509/64 \nveth77d6cc8@if71 UP             fe80::f8da:caff:fed4:811/64 \nbr-7c121159c550  UP             172.25.0.1/16 fe80::42:69ff:feac:2f49/64 \nveth6d5e620@if78 UP             fe80::8c2e:7fff:feb2:230d/64 \n",
+    "ip_route": "default via 10.0.2.2 dev enp0s1 proto dhcp src 10.0.2.15 metric 100 \n10.0.2.0/24 dev enp0s1 proto kernel scope link src 10.0.2.15 metric 100 \n10.0.2.2 dev enp0s1 proto dhcp scope link src 10.0.2.15 metric 100 \n10.0.2.3 dev enp0s1 proto dhcp scope link src 10.0.2.15 metric 100 \n172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown \n172.23.0.0/16 dev br-5d95393eafc3 proto kernel scope link src 172.23.0.1 \n172.24.0.0/16 dev br-febd1456d95f proto kernel scope link src 172.24.0.1 linkdown \n172.25.0.0/16 dev br-7c121159c550 proto kernel scope link src 172.25.0.1 \n",
+    "isolation_mode": "isolate",
+    "nft_offkeep_lab": "table inet offkeep_lab {\n\tset lan4 {\n\t\ttype ipv4_addr\n\t\tflags interval\n\t\telements = { 127.0.0.0/8, 172.16.0.0/12,\n\t\t\t     192.168.0.0/16, 224.0.0.0/24 }\n\t}\n\n\tset lan6 {\n\t\ttype ipv6_addr\n\t\tflags interval\n\t\telements = { ::1,\n\t\t\t     fd00::/8,\n\t\t\t     fe80::/10,\n\t\t\t     ff02::/16 }\n\t}\n\n\tchain output {\n\t\ttype filter hook output priority filter - 10; policy accept;\n\t\toifname \"lo\" accept\n\t\tip daddr @lan4 accept\n\t\tip6 daddr @lan6 accept\n\t\tip daddr 10.0.2.2 tcp sport 22 accept\n\t\tjump wan_out\n\t}\n\n\tchain forward {\n\t\ttype filter hook forward priority filter - 10; policy accept;\n\t\tip daddr @lan4 accept\n\t\tip6 daddr @lan6 accept\n\t\tjump wan_fwd\n\t}\n\n\tchain wan_out {\n\t\tct state new log prefix \"offkeep-lab-wan-out \" level info\n\t\tcounter packets 54 bytes 3456 drop\n\t}\n\n\tchain wan_fwd {\n\t\tct state new log prefix \"offkeep-lab-wan-fwd \" level info\n\t\tcounter packets 10 bytes 600 drop\n\t}\n}\n",
+    "resolv_conf": "# This is /run/systemd/resolve/stub-resolv.conf managed by man:systemd-resolved(8).\n# Do not edit.\n#\n# This file might be symlinked as /etc/resolv.conf. If you're looking at\n# /etc/resolv.conf and seeing this text, you have followed the symlink.\n#\n# This is a dynamic resolv.conf file for connecting local clients to the\n# internal DNS stub resolver of systemd-resolved. This file lists all\n# configured search domains.\n#\n# Run \"resolvectl status\" to see details about the uplink DNS servers\n# currently in use.\n#\n# Third party programs should typically not access this file directly, but only\n# through the symlink at /etc/resolv.conf. To manage man:resolv.conf(5) in a\n# different way, replace this symlink by a static file or a different symlink.\n#\n# See man:systemd-resolved.service(8) for details about the supported modes of\n# operation for /etc/resolv.conf.\n\nnameserver 127.0.0.53\noptions edns0 trust-ad\nsearch .\n"
+  },
+  "run_id": "detect-20261207T194646Z",
+  "started": "2026-12-07T19:46:46Z",
+  "tools": {
+    "chromium": "159.0.8154.6",
+    "libzim": "4.1.0",
+    "playwright": "1.65.3",
+    "zimcheck": [
+      "zim-tools 3.8.0"
+    ]
+  },
+  "wan_connections_blocked": {
+    "count": 110795,
+    "destinations": {
+      "1.1.1.1:443/TCP via forward": 10,
+      "1.1.1.1:443/TCP via output": 10,
+      "1.1.1.1:53/UDP via output": 2,
+      "10.0.2.3:53/TCP via output": 1511,
+      "10.0.2.3:53/UDP via output": 109198,
+      "172.232.132.19:123/UDP via output": 1,
+      "192.36.143.130:123/UDP via output": 1,
+      "194.58.206.148:123/UDP via output": 1,
+      "2606:4700:4700:0000:0000:0000:0000:1111:443/TCP via output": 10,
+      "64.236.24.12:80/TCP via output": 14,
+      "74.125.155.132:80/TCP via output": 16,
+      "82.196.110.171:123/UDP via output": 1,
+      "9.9.9.9:443/TCP via forward": 10,
+      "9.9.9.9:443/TCP via output": 10
+    }
+  }
+}
