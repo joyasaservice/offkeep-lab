@@ -1,0 +1,36 @@
+# WAN boundary for the offkeep-lab VM. Loaded by isolation.sh; drop rules are appended in isolate mode.
+# LAN here means the VM itself and its container bridges. 10.0.2.0/24 is QEMU user networking
+# (hypervisor host, DNS forwarder and NAT to the internet), so it counts as WAN. Link-local
+# multicast (LLMNR, mDNS, IGMP) never leaves the segment, so it counts as LAN.
+table inet offkeep_lab {
+  set lan4 {
+    type ipv4_addr; flags interval
+    elements = { 127.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 224.0.0.0/24 }
+  }
+  set lan6 {
+    type ipv6_addr; flags interval
+    elements = { ::1/128, fe80::/10, fd00::/8, ff02::/16 }
+  }
+
+  chain output {
+    type filter hook output priority filter - 10; policy accept;
+    oifname "lo" accept
+    ip daddr @lan4 accept
+    ip6 daddr @lan6 accept
+    # Replies on the SSH control channel to the hypervisor host.
+    ip daddr 10.0.2.2 tcp sport 22 accept
+    jump wan_out
+  }
+  chain forward {
+    type filter hook forward priority filter - 10; policy accept;
+    ip daddr @lan4 accept
+    ip6 daddr @lan6 accept
+    jump wan_fwd
+  }
+  chain wan_out {
+    ct state new log prefix "offkeep-lab-wan-out " level info
+  }
+  chain wan_fwd {
+    ct state new log prefix "offkeep-lab-wan-fwd " level info
+  }
+}

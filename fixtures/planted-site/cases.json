@@ -1,0 +1,21 @@
+{
+  "cases": [
+    {"id": "internal-link", "element": "link", "target": "target-page", "text": "A page in the archive", "class": "works"},
+    {"id": "internal-redirect", "element": "link", "target": "old-name", "text": "A redirect to a page in the archive", "class": "works"},
+    {"id": "internal-pdf", "element": "link", "target": "docs/included.pdf", "text": "Full text (PDF), in the archive", "class": "works"},
+    {"id": "internal-image", "element": "image", "target": "assets/photo.png", "text": "An image in the archive", "class": "works"},
+    {"id": "internal-stylesheet", "element": "stylesheet", "target": "assets/style.css", "text": "A page with a style sheet in the archive", "class": "works"},
+    {"id": "missing-page", "element": "link", "target": "not-in-archive", "text": "A page that the archive does not hold", "class": "missing"},
+    {"id": "missing-image", "element": "image", "target": "assets/not-in-archive.png", "text": "An image that the archive does not hold", "class": "missing"},
+    {"id": "external-pdf", "element": "link", "target": "https://external.example/paper.pdf", "text": "Full text (PDF), on an external server", "class": "needs-internet"},
+    {"id": "external-citation", "element": "link", "target": "https://external.example/cited-page.html", "text": "Source: a web page on an external server", "class": "needs-internet"},
+    {"id": "external-link-no-scheme", "element": "link", "target": "//external.example/paper-no-scheme.pdf", "text": "Full text (PDF), address with no scheme", "class": "needs-internet"},
+    {"id": "external-script-link", "element": "script-link", "target": "https://external.example/paper-from-script.pdf", "text": "Full text (PDF), link from a script", "class": "needs-internet"},
+    {"id": "external-image", "element": "image", "target": "https://external.example/photo.png", "text": "An image from an external server", "class": "needs-internet"},
+    {"id": "external-stylesheet", "element": "stylesheet", "target": "https://external.example/style.css", "text": "A page with a style sheet from an external server", "class": "needs-internet"},
+    {"id": "external-script", "element": "script", "target": "https://external.example/widget.js", "text": "A page with a script from an external server", "class": "needs-internet"},
+    {"id": "external-iframe", "element": "iframe", "target": "https://external.example/player.html", "text": "An embedded page from an external server", "class": "needs-internet"},
+    {"id": "external-media", "element": "media", "target": "https://external.example/clip.mp4", "text": "A video from an external server", "class": "needs-internet"},
+    {"id": "external-css-image", "element": "css-image", "target": "https://external.example/background.png", "text": "An image that a style sheet loads from an external server", "class": "needs-internet"}
+  ]
+}

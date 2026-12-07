@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+.env
+.env.*
+!.env.example
+# VM disk, keys and application data
+lab/state/
+# Raw run output. Curated evidence goes into experiments/<name>/results/.
+experiments/*/runs/
+# Archives and downloads. Each experiment records the source and the SHA-256.
+*.zim
+fixtures/downloads/
