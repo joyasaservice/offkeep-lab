@@ -1,0 +1,161 @@
+lab/network/isolation.nft
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 2-4,6-30,32-33,35-36
+  s_a1740bc5c9dfd5::t_2775bf2f393520 1,5,31,34
+METHOD.md
+  s_a1740bc5c9dfd5::t_0c4fbf05123f10 40
+  s_a1740bc5c9dfd5::t_37a96b6e7af0a9 30
+  s_a1740bc5c9dfd5::t_b3178c755f7a09 31
+  s_a1740bc5c9dfd5::t_6f338ef17d6c04 20,23-29,32,34,44-45,70-71,74,76
+  s_a1740bc5c9dfd5::t_3c661d37905b11 1-2,4-18,21-22,33,36-37,41-43,46-69,72-73,75
+  s_a1740bc5c9dfd5::t_11ac4a00b48ae4 3,19
+  s_a1740bc5c9dfd5::t_01d1dae08de8d4 35,38-39
+fixtures/planted-site/build.py
+  s_a1740bc5c9dfd5::t_ebba120912df1b 1,4,224
+  s_a1740bc5c9dfd5::t_8e4186dbca829d 2-3,5-11,13-24,27-28,31-85,103-105,109,123-147,162-197,200,204-223,225-233
+  s_a1740bc5c9dfd5::t_e2374fa1a0686e 201-203
+  s_a1740bc5c9dfd5::t_85207e3cff0d48 12,25-26,29-30,86-102,106-108,110-122,148-161,198-199
+src/offkeep_lab/isolation.py
+  s_a1740bc5c9dfd5::t_574c28cd59c555 101
+  s_a1740bc5c9dfd5::t_2775bf2f393520 3,17,19,35,208,211,230-231
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-2,4-16,18,20-34,36-100,102,104-207,209-210,212-229,232-237
+  s_a1740bc5c9dfd5::t_f2dbf2f1bd74e3 103
+tests/test_isolation.py
+  s_a1740bc5c9dfd5::t_d7fd035cf22a41 1-50
+lab/network/hosts
+  s_a1740bc5c9dfd5::t_5282653a25a19d 2
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1
+experiments/updates/README.md
+  s_a1740bc5c9dfd5::t_fd0f9230bbbf59 1-31,33-55,57-66,68-71
+  s_a1740bc5c9dfd5::t_01d1dae08de8d4 56
+  s_a1740bc5c9dfd5::t_413218a8da7401 67
+  s_a1740bc5c9dfd5::t_f8802f99f4cb52 32
+lab/vm/ssh.sh
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-4
+experiments/_template/README.md
+  s_a1740bc5c9dfd5::t_01d1dae08de8d4 33
+  s_a1740bc5c9dfd5::t_3c661d37905b11 1-32,34-45
+src/offkeep_lab/evidence.py
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-85
+pyproject.toml
+  s_a1740bc5c9dfd5::t_fe15e44344bbb7 37-40
+  s_a1740bc5c9dfd5::t_b3178c755f7a09 35-36
+  s_a1740bc5c9dfd5::t_11ac4a00b48ae4 4
+  s_a1740bc5c9dfd5::t_04b83e2e6b3497 1-3,5,7-34,41-49
+  s_a1740bc5c9dfd5::t_3c661d37905b11 6
+experiments/detect/README.md
+  s_a1740bc5c9dfd5::t_413218a8da7401 121
+  s_a1740bc5c9dfd5::t_8a490807684c83 1-6,9-11,35,38,41-42,47,90-101,107-109,112-119,123-124
+  s_a1740bc5c9dfd5::t_29bfd63bd620b6 14,27,33,50-53,55,60-66,72
+  s_a1740bc5c9dfd5::t_c8fd13dc06eee0 36-37,39-40,67
+  s_a1740bc5c9dfd5::t_37a96b6e7af0a9 15-25,28,30-31,102-106,110-111,120,122
+  s_a1740bc5c9dfd5::t_b99306b5db3b1b 7-8,12-13
+  s_a1740bc5c9dfd5::t_95d2e0d803cb54 86
+  s_a1740bc5c9dfd5::t_f8802f99f4cb52 46
+  s_a1740bc5c9dfd5::t_6d1d7ae9cf4e51 32
+  s_a1740bc5c9dfd5::t_9a0dc10118f855 26
+  s_a1740bc5c9dfd5::t_b3178c755f7a09 48-49
+  s_a1740bc5c9dfd5::t_28f831275af4e2 29,34,43-45
+  s_a1740bc5c9dfd5::t_4ac954adfe0ca6 54,56-59,68-71,73-85,87-89
+lab/vm/sync.sh
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1,4-5,7-9,11,14,18,22-23
+  s_a1740bc5c9dfd5::t_04b83e2e6b3497 2-3,6,10,12-13,15-17,19-21
+.pre-commit-config.yaml
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-27
+fixtures/planted-site/README.md
+  s_a1740bc5c9dfd5::t_e2374fa1a0686e 1-6,9-15,17-22,24-26,30,47,50-54
+  s_a1740bc5c9dfd5::t_37a96b6e7af0a9 8,16,46
+  s_a1740bc5c9dfd5::t_95d2e0d803cb54 49
+  s_a1740bc5c9dfd5::t_4ac954adfe0ca6 7,23,27-29,31-45,48
+src/offkeep_lab/compose.py
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-85
+README.md
+  s_a1740bc5c9dfd5::t_3c661d37905b11 1-20,22-44,46
+  s_a1740bc5c9dfd5::t_d7fd035cf22a41 21
+  s_a1740bc5c9dfd5::t_16e1769632be48 45
+lab/apps/kiwix/compose.yaml
+  s_a1740bc5c9dfd5::t_16e1769632be48 1-2,8
+  s_a1740bc5c9dfd5::t_5282653a25a19d 3
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 4-7,9-20
+.github/workflows/checks.yml
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-21
+lab/README.md
+  s_a1740bc5c9dfd5::t_b6ea8a39cae0ae 8
+  s_a1740bc5c9dfd5::t_16e1769632be48 1-6,9-30,32-75
+  s_a1740bc5c9dfd5::t_574c28cd59c555 7,31
+experiments/detect/archives.toml
+  s_a1740bc5c9dfd5::t_120c2dede5749e 1-12
+lab/vm/pins.env
+  s_a1740bc5c9dfd5::t_f3de31a288372c 6
+  s_a1740bc5c9dfd5::t_2775bf2f393520 7
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-5,8-12
+lab/network/isolation.sh
+  s_a1740bc5c9dfd5::t_01d1dae08de8d4 3-4
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-2,6-7,9-13,16-18,21-25,27,30,33-34
+  s_a1740bc5c9dfd5::t_2775bf2f393520 5,8,14-15,19-20,26,28-29,31-32
+src/offkeep_lab/__init__.py
+  s_a1740bc5c9dfd5::t_04b83e2e6b3497 1
+lab/vm/start.sh
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-4,6-28
+  s_a1740bc5c9dfd5::t_2775bf2f393520 5
+.editorconfig
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-12
+src/offkeep_lab/planted.py
+  s_a1740bc5c9dfd5::t_4d9526a1f67d69 70,79,88,92
+  s_a1740bc5c9dfd5::t_8e4186dbca829d 1-7,9,27-45,51-55,61-69,71-77,80,82-87,89-91
+  s_a1740bc5c9dfd5::t_ebba120912df1b 10,14
+  s_a1740bc5c9dfd5::t_21030141add3ac 8,78,81
+  s_a1740bc5c9dfd5::t_85207e3cff0d48 11-13,15-26,46-50
+  s_a1740bc5c9dfd5::t_c8fd13dc06eee0 56-60
+lab/vm/common.sh
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-4,7-14,16-25
+  s_a1740bc5c9dfd5::t_04b83e2e6b3497 6
+  s_a1740bc5c9dfd5::t_2775bf2f393520 5,15
+fixtures/planted-site/cases.json
+  s_a1740bc5c9dfd5::t_c8fd13dc06eee0 3-5,10,14
+  s_a1740bc5c9dfd5::t_8e4186dbca829d 1-2,20-21
+  s_a1740bc5c9dfd5::t_85207e3cff0d48 6-9,11-13,15-19
+.gitignore
+  s_a1740bc5c9dfd5::t_04b83e2e6b3497 1-19
+tests/test_detect_inputs.py
+  s_a1740bc5c9dfd5::t_1198b4eec68de5 1-30
+.python-version
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1
+lab/vm/guest-prepare.sh
+  s_a1740bc5c9dfd5::t_574c28cd59c555 1-33
+experiments/analytics/README.md
+  s_a1740bc5c9dfd5::t_a71ea53326abab 9-10
+  s_a1740bc5c9dfd5::t_b3178c755f7a09 19,21-26,44-47,52-53
+  s_a1740bc5c9dfd5::t_413218a8da7401 64
+  s_a1740bc5c9dfd5::t_c89f127a39cbd3 1
+  s_a1740bc5c9dfd5::t_540fe07b4b9a34 2-8,11-18,20,27-43,48-51,54-63,65-67
+lab/vm/prepare.sh
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-13,15-20,23-25,27-38,41-47
+  s_a1740bc5c9dfd5::t_2775bf2f393520 14,21-22,26,39-40
+tests/test_planted.py
+  s_a1740bc5c9dfd5::t_85207e3cff0d48 10,16-26,37,39-41,43-49,51-56,63-68,87-91,94,122-127
+  s_a1740bc5c9dfd5::t_1198b4eec68de5 50,106-121
+  s_a1740bc5c9dfd5::t_95d2e0d803cb54 59,61-62
+  s_a1740bc5c9dfd5::t_4d9526a1f67d69 75
+  s_a1740bc5c9dfd5::t_c8fd13dc06eee0 73
+  s_a1740bc5c9dfd5::t_e2374fa1a0686e 1-9,11-15,27-36,38,42,57-58,60,69-72,74,76-86,92-93,95-105
+lab/vm/stop.sh
+  s_a1740bc5c9dfd5::t_4ffa23dedc0ba1 1-9
+uv.lock
+  s_a1740bc5c9dfd5::t_d49c0870dfd1b3 1-421
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "0f3fab5b6d4e648a8610df800bf49c84d498cdb2",
+  "prompts": {},
+  "sessions": {
+    "s_a1740bc5c9dfd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d981d3d8-99a4-4de1-a42b-d491d2402444",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "solsarratea <ssarratea@mailbox.org>"
+    }
+  }
+}
