@@ -1,0 +1,26 @@
+experiments/capture/README.md
+  s_a1740bc5c9dfd5::t_a793f1e81d4726 1-6,8-10,12,19-20,22-26,29,31-33,39-41,44,48-53,55,57,59
+  s_a1740bc5c9dfd5::t_b3178c755f7a09 11,27-28
+  s_a1740bc5c9dfd5::t_01d1dae08de8d4 42
+  s_a1740bc5c9dfd5::t_9a0dc10118f855 15-16,21,30,34-38,43,45-47,54,58
+  s_a1740bc5c9dfd5::t_413218a8da7401 56
+  s_a1740bc5c9dfd5::t_6d1d7ae9cf4e51 13-14,17-18
+  s_a1740bc5c9dfd5::t_2715efbe9915c5 60
+  s_a1740bc5c9dfd5::t_c3116f6917a6b4 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "fddfe0e454dce1f2194687e68a9d658e08dacde7",
+  "prompts": {},
+  "sessions": {
+    "s_a1740bc5c9dfd5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d981d3d8-99a4-4de1-a42b-d491d2402444",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "solsarratea <ssarratea@mailbox.org>"
+    }
+  }
+}
