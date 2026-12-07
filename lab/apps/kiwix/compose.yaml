@@ -1,11 +1,12 @@
 # kiwix-serve, which serves ZIM archives over HTTP at http://127.0.0.1:8090/ in the VM.
-# It reads the archives from lab/state/apps/kiwix/serve/. The list below is the 2 archives of `detect`.
+# It serves each archive in lab/state/apps/kiwix/serve/. Each runner puts only its own archives there.
 name: offkeep-kiwix
 
 services:
   kiwix:
     image: ghcr.io/kiwix/kiwix-serve:3.8.2@sha256:e478554a9920412eeb5ce1d73f24e4b28445ebed233187cdd03c623c32be46a5
-    command: ["planted.zim", "cyborg.zim"]
+    cgroup_parent: ${OFFKEEP_LAB_CGROUP_PARENT:-}
+    command: ["*.zim"]
     working_dir: /data
     volumes:
       - ../../state/apps/kiwix/serve:/data:ro

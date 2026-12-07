@@ -1,6 +1,6 @@
 # analytics: can Matomo work as an offline analytics tool?
 
-- Status: `not-run` in this lab
+- Status: `run` in this lab. The last run is `analytics-20261207T162154Z`.
 
 ## Question
 
@@ -31,21 +31,57 @@ The traffic is synthetic, so it does not show how real readers behave.
 
 | Input | Content |
 | --- | --- |
-| `fixtures/zim-corpus` | 3 small ZIM archives in English, French and Swahili, about 1000 articles |
+| `fixtures/zim-corpus` | 3 small ZIM archives in English, French and Swahili, 1040 articles |
 | Synthetic traffic | 3 simulated days of requests. The generator records the ground truth. |
 | Offspot Metrics v0.3.1 | As shipped, one package for each ZIM |
 | Matomo 5.14.3 with MariaDB 11.8.8 | Lean configuration: php-fpm, small database buffers, internet features off |
 | Caddy 2.10.2 and kiwix-tools 3.8.2 | Caddy writes the JSON access log in front of `kiwix-serve` |
 
-The manifest pins each image by digest.
+The manifest records the digest of each image and the SHA-256 of each corpus archive.
+
+## Files
+
+| File | Content |
+| --- | --- |
+| `traffic.py` | Sends the requests through Caddy, writes `ground-truth.json`, and copies the Caddy log onto the 3 simulated days |
+| `expected.py` | The expected value of each metric, from the ground truth |
+| `run.py` | The runner: the 5 steps, the comparison and the results |
+
+## Simulated days
+
+Offspot Metrics works in real time, so traffic that arrives in a few seconds goes into one minute of one hour.
+For that reason each request has a sequence header. After the traffic, `traffic.py` copies the Caddy log and sets the time of each line to the planned time of its request, on 3 simulated days that end yesterday.
+No other part of a line changes, and the two tools read the same copy.
 
 ## Procedure
 
-1. Send the traffic through Caddy and save the ground truth.
-2. Give the log to Offspot Metrics and read its indicators.
-3. Import the log into Matomo with default options, then with the documented options.
-4. Run Matomo in batch mode: start, import, archive, stop.
-5. Compare each reported value with the ground truth and sample the resources.
+1. Start the VM and copy the checkout: `lab/vm/start.sh`, then `lab/vm/sync.sh push`.
+2. Prepare the VM while it is connected. These commands run in the VM, in the checkout:
+
+   ```sh
+   lab/vm/guest-prepare.sh kiwix caddy offspot matomo
+   uv run --locked --script fixtures/zim-corpus/build_corpus.py
+   ```
+
+3. Run the experiment in the VM:
+
+   ```sh
+   uv run --locked python experiments/analytics/run.py
+   ```
+
+4. Copy the results to the Mac: `lab/vm/sync.sh pull`.
+
+The runner does 5 steps, each with the WAN blocked:
+
+| Step | What it does |
+| --- | --- |
+| T | Sends the traffic through Caddy and saves the ground truth |
+| A | Gives the log to a new Offspot Metrics and reads its indicators |
+| B | Imports the log into Matomo site 1 with default options, then archives |
+| C | Imports the log into Matomo site 2 with the documented options, then archives |
+| D | Batch mode: Matomo is stopped at rest. One cycle starts it, imports into site 3, archives and stops it. |
+
+Then the runner compares each reported value with the expected value.
 
 ## Conditions
 
@@ -61,6 +97,7 @@ Each run writes one folder: `results/<run-id>/`. The run ID is `analytics-<UTC t
 | `manifest.json` | Git revision, versions, image digests, corpus checksums, isolation probes |
 | `ground-truth.json` | The traffic that the generator sent |
 | `summary.json` | The accuracy table and the cost table |
+| `accuracy.json` | One row for each check: tool, metric, key, expected value, reported value |
 | `report.md` | The findings, the answer and the limits |
 | `matomo-import-*.txt` | The output of each Matomo import |
 

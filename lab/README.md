@@ -5,7 +5,7 @@ The lab is one disposable VM, its firewall rules and the application recipes.
 | Folder | Content |
 | --- | --- |
 | `lab/vm/` | The scripts that make, start and stop the VM. They run on the Mac. One script, `guest-prepare.sh`, runs in the VM and installs the tools. |
-| `lab/network/` | The firewall rules. They apply in the VM. |
+| `lab/network/` | The firewall rules, the local host names and the server budget. They apply in the VM. |
 | `lab/apps/` | One Compose recipe for each application |
 | `lab/state/` | The VM disk, the SSH key and the application data. Git ignores this folder. |
 
@@ -28,7 +28,7 @@ Run each command on the Mac, in the repository root.
 lab/vm/prepare.sh       # download and verify the pinned image, make the disk, the SSH key and the cloud-init seed
 lab/vm/start.sh         # boot in the background, then wait for SSH and cloud-init
 lab/vm/sync.sh push     # copy this checkout to /home/lab/offkeep-lab in the VM
-lab/vm/ssh.sh 'cd offkeep-lab && lab/vm/guest-prepare.sh kiwix'   # install uv, zimcheck, the Python packages, Chromium and the kiwix image
+lab/vm/ssh.sh 'cd offkeep-lab && lab/vm/guest-prepare.sh kiwix'   # install the tools, then prepare each named application
 lab/vm/sync.sh pull     # copy each experiments/<name>/results/ folder to the Mac
 lab/vm/stop.sh
 ```
@@ -64,7 +64,16 @@ The script runs only if `/etc/offkeep-lab-vm` exists. Cloud-init writes that fil
 
 | Recipe | Used by | What it does |
 | --- | --- | --- |
-| `lab/apps/kiwix/` | `detect` | `kiwix-serve` 3.8.2 serves `planted.zim` and `cyborg.zim` at `http://127.0.0.1:8090/` in the VM. `prepare.sh` gets the pinned image while the VM is connected. |
+| `lab/apps/kiwix/` | `detect`, `analytics` | `kiwix-serve` 3.8.2 serves each archive in `lab/state/apps/kiwix/serve/` on port 8090. Each runner puts only its own archives there. |
+| `lab/apps/caddy/` | `analytics` | Caddy 2.10.2 in front of `kiwix-serve`, at `http://kiwix.lab/`. It writes the JSON access log that the 2 analytics tools read. It also serves Matomo. |
+| `lab/apps/offspot/` | `analytics` | Offspot Metrics 0.3.1, as shipped, at `http://metrics.lab:8085/`. One package for each corpus archive. |
+| `lab/apps/matomo/` | `analytics` | Matomo 5.14.3 with MariaDB 11.8.8 in a lean configuration, at `http://matomo.lab:8084/` |
+
+Each recipe has a `prepare.sh`. It gets the pinned images while the VM is connected. `lab/vm/guest-prepare.sh` runs it for each application that you name.
+`lab/apps/accounts.env` holds one synthetic administrator account. It is for this VM only.
+
+`lab/network/hosts` gives the 3 local names. Caddy and Offspot Metrics select a site by its name.
+`lab/network/labserver.slice` is the server budget of `analytics`: 4 CPU and 4 GiB with no swap.
 
 ## Verified on 2026-12-04
 

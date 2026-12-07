@@ -1,0 +1,40 @@
+
+Logs import summary
+-------------------
+
+    441 requests imported successfully
+    0 requests were downloads
+    1618 requests ignored:
+        7 HTTP errors
+        71 HTTP redirects
+        0 invalid log lines
+        0 filtered log lines
+        0 requests did not match any known site
+        0 requests did not match any --hostname
+        0 requests done by bots, search engines...
+        1540 requests to static resources (css, js, images, ico, ttf...)
+        0 requests to file downloads did not match any --download-extensions
+
+Website import summary
+----------------------
+
+    441 requests imported to 1 sites
+        1 sites already existed
+        0 sites were created:
+
+    0 distinct hostnames did not match any existing site:
+
+
+
+Performance summary
+-------------------
+
+    Total time: 2 seconds
+    Requests imported per second: 202.33 requests per second
+
+Processing your log data
+------------------------
+
+    In order for your logs to be processed by Matomo, you may need to run the following command:
+     ./console core:archive --force-all-websites --url='http://matomo.lab:8084'
+

@@ -1,0 +1,89 @@
+# Matomo with MariaDB in a lean configuration for a small device.
+# - Matomo runs as php-fpm (an fpm-alpine image without its duplicate copy of the code, built from
+#   Dockerfile). Caddy, which already fronts kiwix-serve, serves it as the site matomo.lab:8084
+#   (lab/apps/caddy/Caddyfile). The code lives in lab/state/apps/matomo/html,
+#   read by both. prepare.sh fills it and keeps English translations only. php-fpm starts
+#   workers on demand (php-fpm.conf), and opcache is off (php.ini), so at rest only php-fpm's
+#   master process remains.
+# - MariaDB: small buffers and caches, small preallocated files (applied only when its data
+#   folder is created), no time-zone tables, and glibc set to return freed memory.
+# Install: prepare.sh.
+name: offkeep-matomo
+
+services:
+  matomo:
+    image: offkeep-lab/matomo-slim:5.14.3
+    build: .
+    cgroup_parent: ${OFFKEEP_LAB_CGROUP_PARENT:-}
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # Pre-fill the installer's database step. Synthetic, lab VM only; not published.
+      MATOMO_DATABASE_HOST: db
+      MATOMO_DATABASE_DBNAME: matomo
+      MATOMO_DATABASE_USERNAME: matomo
+      MATOMO_DATABASE_PASSWORD: lab-db-test-only
+    volumes:
+      - ../../state/apps/matomo/html:/var/www/html
+      - ./php-fpm.conf:/usr/local/etc/php-fpm.d/zz-offkeep-lab.conf:ro
+      - ./php.ini:/usr/local/etc/php/conf.d/zz-offkeep-lab.ini:ro
+    ports:
+      # FastCGI for Caddy, which uses host networking. Loopback only.
+      - "127.0.0.1:9084:9000"
+    extra_hosts:
+      - "matomo.lab:host-gateway"
+    healthcheck:
+      # The master process is alive. Connecting to port 9000 would start an on-demand worker.
+      test: ["CMD", "kill", "-0", "1"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 5s
+
+  db:
+    image: mariadb:11.8.8@sha256:24e76fcec8c003a0362d0dd53f4806e7e79458d7fdeaf47437760e19496f5a9c
+    cgroup_parent: ${OFFKEEP_LAB_CGROUP_PARENT:-}
+    command:
+      - mariadbd
+      # Memory: buffers and caches sized for a small analytics database.
+      - --innodb-buffer-pool-size=32M
+      - --innodb-log-buffer-size=2M
+      - --key-buffer-size=1M
+      - --aria-pagecache-buffer-size=8M
+      - --max-connections=20
+      - --table-open-cache=200
+      - --table-open-cache-instances=1
+      - --thread-cache-size=4
+      - --innodb-read-io-threads=1
+      - --innodb-write-io-threads=1
+      - --innodb-purge-threads=1
+      # Disk: small files at creation (96 MB redo log, 3 x 10 MB undo, 12 MB + 12 MB tablespaces
+      # by default), growing in 1 MB steps instead of 64 MB.
+      - --innodb-log-file-size=8M
+      - --innodb-undo-tablespaces=0
+      - --innodb-data-file-path=ibdata1:4M:autoextend
+      - --innodb-temp-data-file-path=ibtmp1:4M:autoextend
+      - --innodb-autoextend-increment=1
+    environment:
+      MARIADB_DATABASE: matomo
+      MARIADB_USER: matomo
+      MARIADB_PASSWORD: lab-db-test-only
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+      # Matomo converts time zones in PHP; the time-zone tables are 2 MB of unused data.
+      MARIADB_INITDB_SKIP_TZINFO: "1"
+      # glibc: one arena, and freed memory returned to the kernel.
+      MALLOC_ARENA_MAX: "1"
+      MALLOC_TRIM_THRESHOLD_: "131072"
+      MALLOC_MMAP_THRESHOLD_: "131072"
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 10s
+
+volumes:
+  db_data:

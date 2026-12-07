@@ -1,0 +1,3 @@
+# Local names of the lab applications. guest-prepare.sh adds them to /etc/hosts in the lab VM.
+# Caddy and Offspot Metrics select a site by its name, so `analytics` needs these names.
+127.0.0.1 kiwix.lab matomo.lab metrics.lab

@@ -1,0 +1,116 @@
+{
+  "condition": "N1",
+  "corpus": {
+    "corpus_en": {
+      "bytes": 6996054,
+      "sha256": "4ff3778ccd218b8580057466fd7c57a6a35d9bff3dfc88be6cbaae5f393fa1a2"
+    },
+    "corpus_fr": {
+      "bytes": 3716115,
+      "sha256": "44606e9c4ff97cc6300d80f8afdaa312e27d091dee0ae039f05bde0f9b0c72a1"
+    },
+    "corpus_sw": {
+      "bytes": 1629849,
+      "sha256": "2b7cc7e6ec1f786c5ed3c9e91a96c85585b2523f6d5c20e6e3b627d9c2ae66a1"
+    }
+  },
+  "finished": "2026-12-07T16:37:37Z",
+  "git": {
+    "diff": null,
+    "revision": null,
+    "status": null
+  },
+  "images": {
+    "caddy": [
+      {
+        "image": "caddy:2.10.2@sha256:c3d7ee5d2b11f9dc54f947f68a734c84e9c9666c92c88a7f30b9cba5da182adb",
+        "repo_digests": [
+          "caddy@sha256:c3d7ee5d2b11f9dc54f947f68a734c84e9c9666c92c88a7f30b9cba5da182adb"
+        ],
+        "service": "caddy"
+      }
+    ],
+    "kiwix": [
+      {
+        "image": "ghcr.io/kiwix/kiwix-serve:3.8.2@sha256:e478554a9920412eeb5ce1d73f24e4b28445ebed233187cdd03c623c32be46a5",
+        "repo_digests": [
+          "ghcr.io/kiwix/kiwix-serve@sha256:e478554a9920412eeb5ce1d73f24e4b28445ebed233187cdd03c623c32be46a5"
+        ],
+        "service": "kiwix"
+      }
+    ],
+    "matomo": [
+      {
+        "image": "mariadb:11.8.8@sha256:24e76fcec8c003a0362d0dd53f4806e7e79458d7fdeaf47437760e19496f5a9c",
+        "repo_digests": [
+          "mariadb@sha256:24e76fcec8c003a0362d0dd53f4806e7e79458d7fdeaf47437760e19496f5a9c"
+        ],
+        "service": "db"
+      },
+      {
+        "image": "offkeep-lab/matomo-slim:5.14.3",
+        "repo_digests": [],
+        "service": "matomo"
+      }
+    ],
+    "offspot": [
+      {
+        "image": "ghcr.io/offspot/metrics:0.3.1@sha256:29c06f50257d8879159a7d1e144e56d3f4eeb5ad78112e6e065f7d4982d5c83d",
+        "repo_digests": [
+          "ghcr.io/offspot/metrics@sha256:29c06f50257d8879159a7d1e144e56d3f4eeb5ad78112e6e065f7d4982d5c83d"
+        ],
+        "service": "metrics"
+      }
+    ]
+  },
+  "isolation": {
+    "A": {
+      "problems": [],
+      "verified": true
+    },
+    "B": {
+      "problems": [],
+      "verified": true
+    },
+    "C": {
+      "problems": [],
+      "verified": true
+    },
+    "D": {
+      "problems": [],
+      "verified": true
+    },
+    "T": {
+      "problems": [],
+      "verified": true
+    },
+    "after": {
+      "problems": [],
+      "verified": true
+    }
+  },
+  "machine": {
+    "compose": "2.26.1-4",
+    "cpus": "4",
+    "disk": "1B-blocks       Used       Avail\n25149710336 5468241920 18608476160",
+    "docker": "26.1.5+dfsg1",
+    "kernel": "6.12.117+deb13-arm64",
+    "machine": "aarch64",
+    "memory_bytes": 6206582784,
+    "os_release": {
+      "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+      "VERSION_ID": "13"
+    },
+    "platform": "Linux-6.12.117+deb13-arm64-aarch64-with-glibc2.41",
+    "python": "3.13.5",
+    "uv": "uv 0.13.4 (aarch64-unknown-linux-gnu)"
+  },
+  "run_id": "analytics-20261207T162154Z",
+  "server_budget": null,
+  "simulated_days": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "started": "2026-12-07T16:21:54Z"
+}

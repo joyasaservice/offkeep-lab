@@ -1,0 +1,30 @@
+# Offspot Metrics, the analytics built for Kiwix hotspots. It watches a folder of Caddy JSON
+# access logs (REVERSE_PROXY_LOGS_LOCATION, files matching caddy_access_logs*.json) and turns them
+# into per-package indicators. Configuration as shipped apart from the paths below.
+name: offkeep-offspot
+
+services:
+  metrics:
+    image: ghcr.io/offspot/metrics:0.3.1@sha256:29c06f50257d8879159a7d1e144e56d3f4eeb5ad78112e6e065f7d4982d5c83d
+    cgroup_parent: ${OFFKEEP_LAB_CGROUP_PARENT:-}
+    environment:
+      PACKAGE_CONF_FILE: /conf/packages.yaml
+      REVERSE_PROXY_LOGS_LOCATION: /reverse-proxy-logs
+      ALLOWED_ORIGINS: http://metrics.lab:8085
+    volumes:
+      - ./packages.yaml:/conf/packages.yaml:ro
+      - ../../state/apps/offspot/logs:/reverse-proxy-logs:ro
+      - offspot_data:/data
+    ports:
+      - "8085:80"
+    extra_hosts:
+      - "metrics.lab:host-gateway"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/api/v1/aggregations"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 10s
+
+volumes:
+  offspot_data:

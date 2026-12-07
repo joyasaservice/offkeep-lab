@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Connected preparation inside the lab VM: uv, zimcheck, Python deps, Chromium, then each app.
+# Connected preparation inside the lab VM: local names, server budget, uv, zimcheck, Python deps, Chromium, then each app.
 # Usage (in the VM, from the checkout): lab/vm/guest-prepare.sh [app ...]
 set -euo pipefail
 [[ -f /etc/offkeep-lab-vm ]] || { echo "error: run this inside the offkeep-lab VM" >&2; exit 2; }
@@ -7,6 +7,16 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 # shellcheck source=pins.env
 source "$ROOT/lab/vm/pins.env"
 cd "$ROOT"
+
+# Add each lab name that /etc/hosts does not already resolve.
+for name in $(grep -v '^#' lab/network/hosts | awk '{for (i = 2; i <= NF; i++) print $i}'); do
+  grep -qE "[[:space:]]$name([[:space:]]|$)" /etc/hosts || echo "127.0.0.1 $name" | sudo tee -a /etc/hosts >/dev/null
+done
+
+if ! cmp -s lab/network/labserver.slice /etc/systemd/system/labserver.slice; then
+  sudo install -m 0644 lab/network/labserver.slice /etc/systemd/system/labserver.slice
+  sudo systemctl daemon-reload
+fi
 
 if [[ "$(uv --version 2>/dev/null)" != "uv $UV_VERSION"* ]]; then
   tmp="$(mktemp -d)"

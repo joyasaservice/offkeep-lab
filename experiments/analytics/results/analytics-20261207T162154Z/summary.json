@@ -1,0 +1,364 @@
+{
+  "accuracy": {
+    "matomo-batch": {
+      "HTTP errors (404)": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "redirects": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "searches": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "stylesheets and scripts": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "tracked by its documented options": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "unique visitors": {
+        "checks": 3,
+        "exact": 0,
+        "not_exact": [
+          {
+            "expected": 12,
+            "key": "2026-12-04",
+            "reported": 31
+          },
+          {
+            "expected": 13,
+            "key": "2026-12-05",
+            "reported": 31
+          },
+          {
+            "expected": 11,
+            "key": "2026-12-06",
+            "reported": 23
+          }
+        ]
+      },
+      "visits": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      }
+    },
+    "matomo-default": {
+      "articles with a wrong page count": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "pages opened (all)": {
+        "checks": 3,
+        "exact": 0,
+        "not_exact": [
+          {
+            "expected": 130,
+            "key": "2026-12-04",
+            "reported": 145
+          },
+          {
+            "expected": 152,
+            "key": "2026-12-05",
+            "reported": 170
+          },
+          {
+            "expected": 102,
+            "key": "2026-12-06",
+            "reported": 126
+          }
+        ]
+      },
+      "pages opened per ZIM": {
+        "checks": 9,
+        "exact": 9,
+        "not_exact": []
+      },
+      "searches": {
+        "checks": 3,
+        "exact": 0,
+        "not_exact": [
+          {
+            "expected": 5,
+            "key": "2026-12-04",
+            "reported": 0
+          },
+          {
+            "expected": 6,
+            "key": "2026-12-05",
+            "reported": 0
+          },
+          {
+            "expected": 8,
+            "key": "2026-12-06",
+            "reported": 0
+          }
+        ]
+      },
+      "tracked by its own default rules": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "unique visitors": {
+        "checks": 3,
+        "exact": 0,
+        "not_exact": [
+          {
+            "expected": 12,
+            "key": "2026-12-04",
+            "reported": 31
+          },
+          {
+            "expected": 13,
+            "key": "2026-12-05",
+            "reported": 31
+          },
+          {
+            "expected": 11,
+            "key": "2026-12-06",
+            "reported": 23
+          }
+        ]
+      },
+      "visits": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      }
+    },
+    "matomo-options": {
+      "HTTP errors (404)": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "redirects": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "searches": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "stylesheets and scripts": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "tracked by its documented options": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      },
+      "unique visitors": {
+        "checks": 3,
+        "exact": 0,
+        "not_exact": [
+          {
+            "expected": 12,
+            "key": "2026-12-04",
+            "reported": 31
+          },
+          {
+            "expected": 13,
+            "key": "2026-12-05",
+            "reported": 31
+          },
+          {
+            "expected": 11,
+            "key": "2026-12-06",
+            "reported": 23
+          }
+        ]
+      },
+      "visits": {
+        "checks": 3,
+        "exact": 3,
+        "not_exact": []
+      }
+    },
+    "offspot": {
+      "home visits": {
+        "checks": 12,
+        "exact": 12,
+        "not_exact": []
+      },
+      "minutes of activity": {
+        "checks": 12,
+        "exact": 12,
+        "not_exact": []
+      }
+    }
+  },
+  "cost": {
+    "matomo": {
+      "archive_seconds": {
+        "default": 3.72,
+        "options": 1.63
+      },
+      "code_bytes": 68033226,
+      "cpu_at_rest_median": 0.0001,
+      "data_bytes": 40862135,
+      "import_seconds": {
+        "default": 2.52,
+        "options": 6.88
+      },
+      "importer_peak_rss_bytes": 41328640,
+      "software_bytes": 453288791,
+      "working_memory_at_rest_bytes": 71012352,
+      "working_memory_peak_bytes": 181895168
+    },
+    "matomo-batch": {
+      "archive_seconds": 2.71,
+      "import_seconds": 6.67,
+      "importer_peak_rss_bytes": 41312256,
+      "start_seconds": 11.39,
+      "stop_seconds": 0.44,
+      "working_memory_at_rest_bytes": 0,
+      "working_memory_peak_bytes": 184397824
+    },
+    "offspot": {
+      "cpu_at_rest_median": 0.0116,
+      "data_bytes": 86097,
+      "seconds_until_final_report": 109.7,
+      "software_bytes": 148454759,
+      "working_memory_at_rest_bytes": 60981248,
+      "working_memory_peak_bytes": 106360832
+    }
+  },
+  "isolation_check": "pass",
+  "matomo_ui": {
+    "login_page": {
+      "bytes": 192039,
+      "status": 200
+    },
+    "scripts": {
+      "bytes": 1641297,
+      "status": 200
+    },
+    "stylesheets": {
+      "bytes": 616763,
+      "status": 200
+    }
+  },
+  "privacy": {
+    "matomo": {
+      "distinct_visitor_ids_by_site": [
+        "1",
+        "85",
+        "2",
+        "85"
+      ],
+      "ip_anonymisation_bytes": "Nothing found",
+      "privacy_options": "PrivacyManager.ipAnonymizerEnabled\t1\n",
+      "visit_columns": [
+        "idvisit",
+        "idsite",
+        "idvisitor",
+        "visit_last_action_time",
+        "config_id",
+        "location_ip",
+        "profilable",
+        "user_id",
+        "visit_first_action_time",
+        "visit_goal_buyer",
+        "visit_goal_converted",
+        "visitor_returning",
+        "visitor_seconds_since_first",
+        "visitor_seconds_since_order",
+        "visitor_count_visits",
+        "visit_entry_idaction_name",
+        "visit_entry_idaction_url",
+        "visit_exit_idaction_name",
+        "visit_exit_idaction_url",
+        "visit_total_actions",
+        "visit_total_interactions",
+        "visit_total_searches",
+        "referer_keyword",
+        "referer_name",
+        "referer_type",
+        "referer_url",
+        "location_browser_lang",
+        "config_browser_engine",
+        "config_browser_name",
+        "config_browser_version",
+        "config_client_type",
+        "config_device_brand",
+        "config_device_model",
+        "config_device_type",
+        "config_os",
+        "config_os_version",
+        "visit_total_events",
+        "visitor_localtime",
+        "visitor_seconds_since_last",
+        "config_resolution",
+        "config_cookie",
+        "config_flash",
+        "config_java",
+        "config_pdf",
+        "config_quicktime",
+        "config_realplayer",
+        "config_silverlight",
+        "config_windowsmedia",
+        "ai_agent_name",
+        "visit_total_time",
+        "location_city",
+        "location_country",
+        "location_latitude",
+        "location_longitude",
+        "location_region",
+        "last_idlink_va",
+        "custom_dimension_1",
+        "custom_dimension_2",
+        "custom_dimension_3",
+        "custom_dimension_4",
+        "custom_dimension_5"
+      ],
+      "visits_by_site_and_stored_ip": [
+        [
+          "1",
+          "127.0.0.0",
+          "85"
+        ],
+        [
+          "2",
+          "127.0.0.0",
+          "85"
+        ]
+      ]
+    },
+    "offspot": {
+      "article_paths_found": 0,
+      "database_bytes": 77824,
+      "device_addresses_found": 0,
+      "user_agents_found": 0
+    }
+  },
+  "run_id": "analytics-20261207T162154Z",
+  "traffic": {
+    "devices": 16,
+    "requests": 2059,
+    "sessions": 85
+  },
+  "wan_attempts": {
+    "A": 349,
+    "B": 418,
+    "C": 294,
+    "D": 231,
+    "T": 110
+  }
+}

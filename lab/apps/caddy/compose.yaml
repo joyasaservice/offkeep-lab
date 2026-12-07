@@ -1,0 +1,25 @@
+# Caddy in front of kiwix-serve, writing the JSON access logs both analytics tools read.
+# Offspot hotspots put Caddy in front of every package; this is that shape with one package host.
+# Host networking so Caddy logs each client's own address (the traffic generator uses several
+# loopback source addresses as synthetic devices) instead of Docker's bridge gateway.
+# It also serves Matomo (matomo.lab:8084) from Matomo's code folder, read-only.
+name: offkeep-caddy
+
+services:
+  caddy:
+    image: caddy:2.10.2@sha256:c3d7ee5d2b11f9dc54f947f68a734c84e9c9666c92c88a7f30b9cba5da182adb
+    cgroup_parent: ${OFFKEEP_LAB_CGROUP_PARENT:-}
+    network_mode: host
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ../../state/apps/caddy/logs:/logs
+      - ../../state/apps/matomo/html:/var/www/html:ro
+      - caddy_data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/healthz"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+volumes:
+  caddy_data:

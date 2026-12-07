@@ -1,0 +1,746 @@
+[
+  {
+    "expected": 4,
+    "key": "2026-12-04 corpus_en",
+    "match": true,
+    "metric": "home visits",
+    "reported": 4,
+    "tool": "offspot"
+  },
+  {
+    "expected": 6,
+    "key": "2026-12-04 corpus_fr",
+    "match": true,
+    "metric": "home visits",
+    "reported": 6,
+    "tool": "offspot"
+  },
+  {
+    "expected": 6,
+    "key": "2026-12-04 corpus_sw",
+    "match": true,
+    "metric": "home visits",
+    "reported": 6,
+    "tool": "offspot"
+  },
+  {
+    "expected": 16,
+    "key": "2026-12-04 total",
+    "match": true,
+    "metric": "home visits",
+    "reported": 16,
+    "tool": "offspot"
+  },
+  {
+    "expected": 130,
+    "key": "2026-12-04 corpus_en",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 130,
+    "tool": "offspot"
+  },
+  {
+    "expected": 110,
+    "key": "2026-12-04 corpus_fr",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 110,
+    "tool": "offspot"
+  },
+  {
+    "expected": 100,
+    "key": "2026-12-04 corpus_sw",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 100,
+    "tool": "offspot"
+  },
+  {
+    "expected": 340,
+    "key": "2026-12-04 all packages",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 340,
+    "tool": "offspot"
+  },
+  {
+    "expected": 11,
+    "key": "2026-12-05 corpus_en",
+    "match": true,
+    "metric": "home visits",
+    "reported": 11,
+    "tool": "offspot"
+  },
+  {
+    "expected": 10,
+    "key": "2026-12-05 corpus_fr",
+    "match": true,
+    "metric": "home visits",
+    "reported": 10,
+    "tool": "offspot"
+  },
+  {
+    "expected": 4,
+    "key": "2026-12-05 corpus_sw",
+    "match": true,
+    "metric": "home visits",
+    "reported": 4,
+    "tool": "offspot"
+  },
+  {
+    "expected": 25,
+    "key": "2026-12-05 total",
+    "match": true,
+    "metric": "home visits",
+    "reported": 25,
+    "tool": "offspot"
+  },
+  {
+    "expected": 140,
+    "key": "2026-12-05 corpus_en",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 140,
+    "tool": "offspot"
+  },
+  {
+    "expected": 170,
+    "key": "2026-12-05 corpus_fr",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 170,
+    "tool": "offspot"
+  },
+  {
+    "expected": 50,
+    "key": "2026-12-05 corpus_sw",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 50,
+    "tool": "offspot"
+  },
+  {
+    "expected": 300,
+    "key": "2026-12-05 all packages",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 300,
+    "tool": "offspot"
+  },
+  {
+    "expected": 3,
+    "key": "2026-12-06 corpus_en",
+    "match": true,
+    "metric": "home visits",
+    "reported": 3,
+    "tool": "offspot"
+  },
+  {
+    "expected": 8,
+    "key": "2026-12-06 corpus_fr",
+    "match": true,
+    "metric": "home visits",
+    "reported": 8,
+    "tool": "offspot"
+  },
+  {
+    "expected": 5,
+    "key": "2026-12-06 corpus_sw",
+    "match": true,
+    "metric": "home visits",
+    "reported": 5,
+    "tool": "offspot"
+  },
+  {
+    "expected": 16,
+    "key": "2026-12-06 total",
+    "match": true,
+    "metric": "home visits",
+    "reported": 16,
+    "tool": "offspot"
+  },
+  {
+    "expected": 50,
+    "key": "2026-12-06 corpus_en",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 50,
+    "tool": "offspot"
+  },
+  {
+    "expected": 140,
+    "key": "2026-12-06 corpus_fr",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 140,
+    "tool": "offspot"
+  },
+  {
+    "expected": 60,
+    "key": "2026-12-06 corpus_sw",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 60,
+    "tool": "offspot"
+  },
+  {
+    "expected": 270,
+    "key": "2026-12-06 all packages",
+    "match": true,
+    "metric": "minutes of activity",
+    "reported": 270,
+    "tool": "offspot"
+  },
+  {
+    "expected": 46,
+    "key": "2026-12-04 corpus_en",
+    "match": true,
+    "metric": "pages opened per ZIM",
+    "reported": 46,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 41,
+    "key": "2026-12-04 corpus_fr",
+    "match": true,
+    "metric": "pages opened per ZIM",
+    "reported": 41,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 38,
+    "key": "2026-12-04 corpus_sw",
+    "match": true,
+    "metric": "pages opened per ZIM",
+    "reported": 38,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 0,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "articles with a wrong page count",
+    "reported": 0,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 130,
+    "key": "2026-12-04",
+    "match": false,
+    "metric": "pages opened (all)",
+    "reported": 145,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 145,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "tracked by its own default rules",
+    "reported": 145,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 31,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "visits",
+    "reported": 31,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 12,
+    "key": "2026-12-04",
+    "match": false,
+    "metric": "unique visitors",
+    "reported": 31,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 5,
+    "key": "2026-12-04",
+    "match": false,
+    "metric": "searches",
+    "reported": 0,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 56,
+    "key": "2026-12-05 corpus_en",
+    "match": true,
+    "metric": "pages opened per ZIM",
+    "reported": 56,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 73,
+    "key": "2026-12-05 corpus_fr",
+    "match": true,
+    "metric": "pages opened per ZIM",
+    "reported": 73,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 17,
+    "key": "2026-12-05 corpus_sw",
+    "match": true,
+    "metric": "pages opened per ZIM",
+    "reported": 17,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 0,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "articles with a wrong page count",
+    "reported": 0,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 152,
+    "key": "2026-12-05",
+    "match": false,
+    "metric": "pages opened (all)",
+    "reported": 170,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 170,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "tracked by its own default rules",
+    "reported": 170,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 31,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "visits",
+    "reported": 31,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 13,
+    "key": "2026-12-05",
+    "match": false,
+    "metric": "unique visitors",
+    "reported": 31,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 6,
+    "key": "2026-12-05",
+    "match": false,
+    "metric": "searches",
+    "reported": 0,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 15,
+    "key": "2026-12-06 corpus_en",
+    "match": true,
+    "metric": "pages opened per ZIM",
+    "reported": 15,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 52,
+    "key": "2026-12-06 corpus_fr",
+    "match": true,
+    "metric": "pages opened per ZIM",
+    "reported": 52,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 27,
+    "key": "2026-12-06 corpus_sw",
+    "match": true,
+    "metric": "pages opened per ZIM",
+    "reported": 27,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 0,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "articles with a wrong page count",
+    "reported": 0,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 102,
+    "key": "2026-12-06",
+    "match": false,
+    "metric": "pages opened (all)",
+    "reported": 126,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 126,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "tracked by its own default rules",
+    "reported": 126,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 23,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "visits",
+    "reported": 23,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 11,
+    "key": "2026-12-06",
+    "match": false,
+    "metric": "unique visitors",
+    "reported": 23,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 8,
+    "key": "2026-12-06",
+    "match": false,
+    "metric": "searches",
+    "reported": 0,
+    "tool": "matomo-default"
+  },
+  {
+    "expected": 143,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "tracked by its documented options",
+    "reported": 143,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 18,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "redirects",
+    "reported": 18,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 0,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "HTTP errors (404)",
+    "reported": 0,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 545,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "stylesheets and scripts",
+    "reported": 545,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 31,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "visits",
+    "reported": 31,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 12,
+    "key": "2026-12-04",
+    "match": false,
+    "metric": "unique visitors",
+    "reported": 31,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 5,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "searches",
+    "reported": 5,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 183,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "tracked by its documented options",
+    "reported": 183,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 33,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "redirects",
+    "reported": 33,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 4,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "HTTP errors (404)",
+    "reported": 4,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 605,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "stylesheets and scripts",
+    "reported": 605,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 31,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "visits",
+    "reported": 31,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 13,
+    "key": "2026-12-05",
+    "match": false,
+    "metric": "unique visitors",
+    "reported": 31,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 6,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "searches",
+    "reported": 6,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 117,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "tracked by its documented options",
+    "reported": 117,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 20,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "redirects",
+    "reported": 20,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 3,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "HTTP errors (404)",
+    "reported": 3,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 390,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "stylesheets and scripts",
+    "reported": 390,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 23,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "visits",
+    "reported": 23,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 11,
+    "key": "2026-12-06",
+    "match": false,
+    "metric": "unique visitors",
+    "reported": 23,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 8,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "searches",
+    "reported": 8,
+    "tool": "matomo-options"
+  },
+  {
+    "expected": 143,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "tracked by its documented options",
+    "reported": 143,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 18,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "redirects",
+    "reported": 18,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 0,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "HTTP errors (404)",
+    "reported": 0,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 545,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "stylesheets and scripts",
+    "reported": 545,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 31,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "visits",
+    "reported": 31,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 12,
+    "key": "2026-12-04",
+    "match": false,
+    "metric": "unique visitors",
+    "reported": 31,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 5,
+    "key": "2026-12-04",
+    "match": true,
+    "metric": "searches",
+    "reported": 5,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 183,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "tracked by its documented options",
+    "reported": 183,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 33,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "redirects",
+    "reported": 33,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 4,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "HTTP errors (404)",
+    "reported": 4,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 605,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "stylesheets and scripts",
+    "reported": 605,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 31,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "visits",
+    "reported": 31,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 13,
+    "key": "2026-12-05",
+    "match": false,
+    "metric": "unique visitors",
+    "reported": 31,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 6,
+    "key": "2026-12-05",
+    "match": true,
+    "metric": "searches",
+    "reported": 6,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 117,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "tracked by its documented options",
+    "reported": 117,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 20,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "redirects",
+    "reported": 20,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 3,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "HTTP errors (404)",
+    "reported": 3,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 390,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "stylesheets and scripts",
+    "reported": 390,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 23,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "visits",
+    "reported": 23,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 11,
+    "key": "2026-12-06",
+    "match": false,
+    "metric": "unique visitors",
+    "reported": 23,
+    "tool": "matomo-batch"
+  },
+  {
+    "expected": 8,
+    "key": "2026-12-06",
+    "match": true,
+    "metric": "searches",
+    "reported": 8,
+    "tool": "matomo-batch"
+  }
+]

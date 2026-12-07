@@ -1,0 +1,13 @@
+# Offspot's package list (the format of an Offspot image's packages.yaml), one entry per corpus
+# ZIM. A ZIM package is matched by host (kiwix.lab, Caddy's site) and by the ZIM name in its URL.
+---
+packages:
+  - kind: zim
+    title: Corpus EN
+    url: //kiwix.lab/content/corpus_en/index
+  - kind: zim
+    title: Corpus FR
+    url: //kiwix.lab/content/corpus_fr/index
+  - kind: zim
+    title: Corpus SW
+    url: //kiwix.lab/content/corpus_sw/index

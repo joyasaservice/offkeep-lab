@@ -1,0 +1,37 @@
+{
+	# Plain HTTP on a closed LAN: no certificates, no ACME, no admin API.
+	auto_https off
+	admin off
+}
+
+# The package host. Only this site is logged.
+http://kiwix.lab {
+	log {
+		output file /logs/caddy_access_logs.json {
+			mode 0644
+			roll_disabled
+		}
+		format json
+	}
+	reverse_proxy 127.0.0.1:8090
+}
+
+# Matomo: static files from its code folder, PHP from its php-fpm container.
+# The access rules follow Matomo's own nginx configuration. Not logged.
+http://matomo.lab:8084 {
+	root * /var/www/html
+	@private path /config/* /tmp/* /core/* /lang/* /misc/* /.ht* *.twig *.md *.ini
+	respond @private 403
+	@php {
+		path *.php
+		not path /index.php /matomo.php /piwik.php
+	}
+	respond @php 403
+	php_fastcgi 127.0.0.1:9084
+	file_server
+}
+
+# Health check for Compose; not logged.
+http://127.0.0.1 {
+	respond /healthz 200
+}

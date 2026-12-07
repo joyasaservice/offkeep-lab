@@ -1,0 +1,12 @@
+# Server budget of the `analytics` experiment: 4 CPU and 4 GiB, with no swap. An application
+# container joins it through `cgroup_parent` when OFFKEEP_LAB_CGROUP_PARENT=labserver.slice.
+# The name has no dash, because systemd reads a dash in a slice name as nesting.
+[Unit]
+Description=offkeep-lab server budget (4 CPUs, 4 GiB, no swap)
+
+[Slice]
+CPUAccounting=yes
+MemoryAccounting=yes
+CPUQuota=400%
+MemoryMax=4G
+MemorySwapMax=0
